@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="cfv">
+    <Package name="ciras">
+        <Key ID="STR_cfv_ciras_full_flecktarn">
+            <English>CIRAS Flecktarn (Full)</English>
+            <German>CIRAS Flecktarn (Voll)</German>
+        </Key>
+        <Key ID="STR_cfv_ciras_full_multitarn">
+            <English>CIRAS Multitarn (Full)</English>
+            <German>CIRAS Multitarn (Voll)</German>
+        </Key>
+        <Key ID="STR_cfv_ciras_full_tropentarn">
+            <English>CIRAS Tropentarn (Full)</English>
+            <German>CIRAS Tropentarn (Voll)</German>
+        </Key>
+        <Key ID="STR_cfv_ciras_light_flecktarn">
+            <English>CIRAS Flecktarn (Light)</English>
+            <German>CIRAS Flecktarn (Leicht)</German>
+        </Key>
+        <Key ID="STR_cfv_ciras_light_multitarn">
+            <English>CIRAS Multitarn (Light)</English>
+            <German>CIRAS Multitarn (Leicht)</German>
+        </Key>
+        <Key ID="STR_cfv_ciras_light_noptt_flecktarn">
+            <English>CIRAS Flecktarn (Light, no PTT)</English>
+            <German>CIRAS Flecktarn (Leicht, ohne PTT)</German>
+        </Key>
+        <Key ID="STR_cfv_ciras_light_noptt_multitarn">
+            <English>CIRAS Multitarn (Light, no PTT)</English>
+            <German>CIRAS Multitarn (Leicht, ohne PTT)</German>
+        </Key>
+        <Key ID="STR_cfv_ciras_light_noptt_tropentarn">
+            <English>CIRAS Tropentarn (Light, no PTT)</English>
+            <German>CIRAS Tropentarn (Leicht, ohne PTT)</German>
+        </Key>
+        <Key ID="STR_cfv_ciras_light_tropentarn">
+            <English>CIRAS Tropentarn (Light)</English>
+            <German>CIRAS Tropentarn (Leicht)</German>
+        </Key>
+        <Key ID="STR_cfv_ciras_patrol_flecktarn">
+            <English>CIRAS Flecktarn (Patrol)</English>
+            <German>CIRAS Flecktarn (Patrouille)</German>
+        </Key>
+        <Key ID="STR_cfv_ciras_patrol_multitarn">
+            <English>CIRAS Multitarn (Patrol)</English>
+            <German>CIRAS Multitarn (Patrouille)</German>
+        </Key>
+        <Key ID="STR_cfv_ciras_patrol_tropentarn">
+            <English>CIRAS Tropentarn (Patrol)</English>
+            <German>CIRAS Tropentarn (Patrouille)</German>
+        </Key>
+    </Package>
+</Project>
