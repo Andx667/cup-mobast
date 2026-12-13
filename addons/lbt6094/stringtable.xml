@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="cmb">
+    <Package name="lbt6094">
+        <Key ID="STR_cmb_lbt6094_engineer_flecktarn">
+            <English>MOBAST (Flecktarn) Engineer</English>
+            <German>MOBAST (Flecktarn) Pionier</German>
+        </Key>
+        <Key ID="STR_cmb_lbt6094_machinegunner_flecktarn">
+            <English>MOBAST (Flecktarn) Machine Gunner</English>
+            <German>MOBAST (Flecktarn) MG-Schütze</German>
+        </Key>
+        <Key ID="STR_cmb_lbt6094_rifleman_flecktarn">
+            <English>MOBAST (Flecktarn) Rifleman</English>
+            <German>MOBAST (Flecktarn) Schütze</German>
+        </Key>
+    </Package>
+</Project>

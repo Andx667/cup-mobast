@@ -6,3 +6,11 @@ workshop = [
     "497660133",  # CUP Weapons (needed by CUP Units)
     "497661914",  # CUP Units (the vests)
 ]
+
+# With the optional Community Factions Project: hemtt launch cfp
+[cfp]
+extends = "default"
+workshop = [
+    "541888371",  # CUP Vehicles (needed by CFP)
+    "1369691841", # Community Factions Project (the LBT6094 vests)
+]
