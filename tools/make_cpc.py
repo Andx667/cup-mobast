@@ -1,15 +1,14 @@
-"""Flecktarn texture for the CUP CPC 'Camo' slot (the carrier; all 12 roles share it).
-Original pattern: no CUP pixels are used, only positions read off the in-game grid test and CUP's own layout."""
-import sys
+"""Camouflage textures for the CUP CPC 'Camo' slot (the carrier; all 12 roles share it).
+Original pattern: no CUP pixels are used, only positions read off the in-game grid test and CUP's own layout.
+Usage: python tools/make_cpc.py [camo ...], all of them by default"""
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
-from flecktarn import SIZE, pattern, save, webbing, wobble, xx, yy
+from flecktarn import SIZE, camos, pattern, save, webbing, wobble, xx, yy
 # CUP's CPC material reflects twice as much light as the JPC's and Mk4's and adds a blue-grey shine. This paints against both.
-BRIGHTNESS, SHINE, SATURATION, TINT = 0.76, 7, 1.4, (1.04, 1.0, 0.90)
+# The shine greys out dark cloth much more than light cloth, so Flecktarn needs stronger colours than the other two.
+BRIGHTNESS, SHINE = 0.76, 7
+COLOUR = dict(flecktarn=(1.4, (1.04, 1.0, 0.90)), tropentarn=(1.0, (1.0, 1.0, 0.97)), multitarn=(1.08, (0.99, 1.0, 0.94)))    # saturation, tint
 SCALE = 0.72    # the CPC shows its texture about 1.4x larger than the JPC
-HARDWARE = (33, 34, 29)    # lining, binding, buckles, zips
-WEBBING = (40, 42, 34)
-VELCRO = (37, 40, 31)
 CAMO = [    # x1, y1, x2, y2 of the cloth panels; everything else stays plain dark
     (36, 16, 712, 500), (700, 130, 1285, 676),       # front, front flap
     (1335, 20, 1936, 870),                           # back
@@ -43,13 +42,14 @@ def mask(boxes, blur):
     for box in boxes: d.rectangle(box, fill=255)
     return np.asarray(m.filter(ImageFilter.GaussianBlur(blur)), np.float32)[..., None] / 255
 
-img = wobble(pattern(SCALE))
-cloth = mask(CAMO, 1)
-img = img * cloth + np.array(HARDWARE, np.float32) * (1 - cloth)
-loop = mask(LOOP, 1)
-fuzz = np.random.default_rng(7).normal(1, 0.09, (SIZE, SIZE, 1)).astype(np.float32)
-img = img * (1 - 0.35 * mask(LOOP, 6)) * (1 - loop) + np.array(VELCRO, np.float32) * fuzz * loop
-img = webbing(img, ROWS, WEBBING)
-grey = img.mean(2, keepdims=True)
-img = ((grey + (img - grey) * SATURATION) * BRIGHTNESS - SHINE) * np.array(TINT, np.float32)
-save(img.astype(np.float32), "cpc/data/cpc_flecktarn_co", *sys.argv[1:2])
+cloth, loop, loop_shadow = mask(CAMO, 1), mask(LOOP, 1), mask(LOOP, 6)
+for name, camo in camos():
+    img = wobble(pattern(camo, SCALE))
+    img = img * cloth + np.array(camo["hardware"], np.float32) * (1 - cloth)    # lining, binding, buckles, zips
+    fuzz = np.random.default_rng(7).normal(1, 0.09, (SIZE, SIZE, 1)).astype(np.float32)
+    img = img * (1 - 0.35 * loop_shadow) * (1 - loop) + np.array(camo["velcro"], np.float32) * fuzz * loop
+    img = webbing(img, ROWS, camo["webbing"])
+    saturation, tint = COLOUR[name]
+    grey = img.mean(2, keepdims=True)
+    img = ((grey + (img - grey) * saturation) * BRIGHTNESS - SHINE) * np.array(tint, np.float32)
+    save(img.astype(np.float32), f"cpc/data/cpc_{name}_co")

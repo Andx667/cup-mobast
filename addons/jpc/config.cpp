@@ -19,7 +19,29 @@ class CfgPatches {
             QGVAR(weapons_belt),
             QGVAR(fast),
             QGVAR(fast_belt),
-            QGVAR(light_belt)
+            QGVAR(light_belt),
+            QGVAR(tl_tropentarn),
+            QGVAR(tl_belt_tropentarn),
+            QGVAR(communications_tropentarn),
+            QGVAR(communications_belt_tropentarn),
+            QGVAR(medical_tropentarn),
+            QGVAR(medical_belt_tropentarn),
+            QGVAR(weapons_tropentarn),
+            QGVAR(weapons_belt_tropentarn),
+            QGVAR(fast_tropentarn),
+            QGVAR(fast_belt_tropentarn),
+            QGVAR(light_belt_tropentarn),
+            QGVAR(tl_multitarn),
+            QGVAR(tl_belt_multitarn),
+            QGVAR(communications_multitarn),
+            QGVAR(communications_belt_multitarn),
+            QGVAR(medical_multitarn),
+            QGVAR(medical_belt_multitarn),
+            QGVAR(weapons_multitarn),
+            QGVAR(weapons_belt_multitarn),
+            QGVAR(fast_multitarn),
+            QGVAR(fast_belt_multitarn),
+            QGVAR(light_belt_multitarn)
         };
         VERSION_CONFIG;
     };

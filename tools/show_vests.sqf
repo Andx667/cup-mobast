@@ -1,11 +1,16 @@
-// Debug console (in preview, local exec): every vest of one carrier on a soldier, near row facing you, far row facing away.
-// Set the carrier here: "jpc", "cpc" or "mk4". Run again to reset. Wears BWMod's Flecktarn uniform if BWMod is loaded.
+// Debug console (in preview, local exec): every vest of one carrier and camouflage on a soldier, near row facing you, far row facing away.
+// Set the carrier ("jpc", "cpc", "mk4") and camouflage ("Fleck", "Tropen", "Multi") here. Run again to reset.
+// Wears BWMod's matching uniform if BWMod is loaded.
 private _carrier = "jpc";
+private _camo = "Fleck";
 
 { deleteVehicle _x } forEach (missionNamespace getVariable ["cfv_units", []]);
 cfv_units = [];
 private _prefix = format ["cfv_%1_", _carrier];
-private _vests = "getNumber (_x >> 'scope') == 2" configClasses (configFile >> "CfgWeapons") apply { configName _x } select { _x find _prefix == 0 };
+private _vests = "getNumber (_x >> 'scope') == 2" configClasses (configFile >> "CfgWeapons") apply { configName _x } select {
+    _x find _prefix == 0 && { ("_tropentarn" in _x) == (_camo == "Tropen") } && { ("_multitarn" in _x) == (_camo == "Multi") }
+};
+private _uniform = "BWA3_Uniform_" + _camo;
 private _dir = getDir player;
 {
     private _vest = _x;
@@ -16,7 +21,7 @@ private _dir = getDir player;
         _unit disableAI "ALL";
         _unit setPosATL (player modelToWorld [_side, _dist, 0]);
         _unit setDir (_dir + _turn);
-        if (isClass (configFile >> "CfgWeapons" >> "BWA3_Uniform_Fleck")) then { _unit forceAddUniform "BWA3_Uniform_Fleck" };
+        if (isClass (configFile >> "CfgWeapons" >> _uniform)) then { _unit forceAddUniform _uniform };
         _unit addVest _vest;
         cfv_units pushBack _unit;
     } forEach [[6, 180], [9, 0]];

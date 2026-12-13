@@ -5,37 +5,109 @@
             <English>Osprey Mk4 Flecktarn (Automatic Rifleman)</English>
             <German>Osprey Mk4 Flecktarn (MG-Schütze)</German>
         </Key>
+        <Key ID="STR_cfv_mk4_automaticrifleman_multitarn">
+            <English>Osprey Mk4 Multitarn (Automatic Rifleman)</English>
+            <German>Osprey Mk4 Multitarn (MG-Schütze)</German>
+        </Key>
+        <Key ID="STR_cfv_mk4_automaticrifleman_tropentarn">
+            <English>Osprey Mk4 Tropentarn (Automatic Rifleman)</English>
+            <German>Osprey Mk4 Tropentarn (MG-Schütze)</German>
+        </Key>
         <Key ID="STR_cfv_mk4_crewman">
             <English>Osprey Mk4 Flecktarn (Crewman)</English>
             <German>Osprey Mk4 Flecktarn (Besatzung)</German>
+        </Key>
+        <Key ID="STR_cfv_mk4_crewman_multitarn">
+            <English>Osprey Mk4 Multitarn (Crewman)</English>
+            <German>Osprey Mk4 Multitarn (Besatzung)</German>
+        </Key>
+        <Key ID="STR_cfv_mk4_crewman_tropentarn">
+            <English>Osprey Mk4 Tropentarn (Crewman)</English>
+            <German>Osprey Mk4 Tropentarn (Besatzung)</German>
         </Key>
         <Key ID="STR_cfv_mk4_empty">
             <English>Osprey Mk4 Flecktarn (Empty)</English>
             <German>Osprey Mk4 Flecktarn (Leer)</German>
         </Key>
+        <Key ID="STR_cfv_mk4_empty_multitarn">
+            <English>Osprey Mk4 Multitarn (Empty)</English>
+            <German>Osprey Mk4 Multitarn (Leer)</German>
+        </Key>
+        <Key ID="STR_cfv_mk4_empty_tropentarn">
+            <English>Osprey Mk4 Tropentarn (Empty)</English>
+            <German>Osprey Mk4 Tropentarn (Leer)</German>
+        </Key>
         <Key ID="STR_cfv_mk4_engineer">
             <English>Osprey Mk4 Flecktarn (Engineer)</English>
             <German>Osprey Mk4 Flecktarn (Pionier)</German>
+        </Key>
+        <Key ID="STR_cfv_mk4_engineer_multitarn">
+            <English>Osprey Mk4 Multitarn (Engineer)</English>
+            <German>Osprey Mk4 Multitarn (Pionier)</German>
+        </Key>
+        <Key ID="STR_cfv_mk4_engineer_tropentarn">
+            <English>Osprey Mk4 Tropentarn (Engineer)</English>
+            <German>Osprey Mk4 Tropentarn (Pionier)</German>
         </Key>
         <Key ID="STR_cfv_mk4_grenadier">
             <English>Osprey Mk4 Flecktarn (Grenadier)</English>
             <German>Osprey Mk4 Flecktarn (Grenadier)</German>
         </Key>
+        <Key ID="STR_cfv_mk4_grenadier_multitarn">
+            <English>Osprey Mk4 Multitarn (Grenadier)</English>
+            <German>Osprey Mk4 Multitarn (Grenadier)</German>
+        </Key>
+        <Key ID="STR_cfv_mk4_grenadier_tropentarn">
+            <English>Osprey Mk4 Tropentarn (Grenadier)</English>
+            <German>Osprey Mk4 Tropentarn (Grenadier)</German>
+        </Key>
         <Key ID="STR_cfv_mk4_medic">
             <English>Osprey Mk4 Flecktarn (Medic)</English>
             <German>Osprey Mk4 Flecktarn (Sanitäter)</German>
+        </Key>
+        <Key ID="STR_cfv_mk4_medic_multitarn">
+            <English>Osprey Mk4 Multitarn (Medic)</English>
+            <German>Osprey Mk4 Multitarn (Sanitäter)</German>
+        </Key>
+        <Key ID="STR_cfv_mk4_medic_tropentarn">
+            <English>Osprey Mk4 Tropentarn (Medic)</English>
+            <German>Osprey Mk4 Tropentarn (Sanitäter)</German>
         </Key>
         <Key ID="STR_cfv_mk4_officer">
             <English>Osprey Mk4 Flecktarn (Officer)</English>
             <German>Osprey Mk4 Flecktarn (Offizier)</German>
         </Key>
+        <Key ID="STR_cfv_mk4_officer_multitarn">
+            <English>Osprey Mk4 Multitarn (Officer)</English>
+            <German>Osprey Mk4 Multitarn (Offizier)</German>
+        </Key>
+        <Key ID="STR_cfv_mk4_officer_tropentarn">
+            <English>Osprey Mk4 Tropentarn (Officer)</English>
+            <German>Osprey Mk4 Tropentarn (Offizier)</German>
+        </Key>
         <Key ID="STR_cfv_mk4_rifleman">
             <English>Osprey Mk4 Flecktarn (Rifleman)</English>
             <German>Osprey Mk4 Flecktarn (Schütze)</German>
         </Key>
+        <Key ID="STR_cfv_mk4_rifleman_multitarn">
+            <English>Osprey Mk4 Multitarn (Rifleman)</English>
+            <German>Osprey Mk4 Multitarn (Schütze)</German>
+        </Key>
+        <Key ID="STR_cfv_mk4_rifleman_tropentarn">
+            <English>Osprey Mk4 Tropentarn (Rifleman)</English>
+            <German>Osprey Mk4 Tropentarn (Schütze)</German>
+        </Key>
         <Key ID="STR_cfv_mk4_scout">
             <English>Osprey Mk4 Flecktarn (Scout)</English>
             <German>Osprey Mk4 Flecktarn (Aufklärer)</German>
+        </Key>
+        <Key ID="STR_cfv_mk4_scout_multitarn">
+            <English>Osprey Mk4 Multitarn (Scout)</English>
+            <German>Osprey Mk4 Multitarn (Aufklärer)</German>
+        </Key>
+        <Key ID="STR_cfv_mk4_scout_tropentarn">
+            <English>Osprey Mk4 Tropentarn (Scout)</English>
+            <German>Osprey Mk4 Tropentarn (Aufklärer)</German>
         </Key>
     </Package>
 </Project>

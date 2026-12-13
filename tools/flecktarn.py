@@ -1,5 +1,5 @@
-"""Shared Flecktarn pattern for the vest texture scripts. Original pattern: no CUP or BWMod files used."""
-import os, subprocess, tempfile
+"""Shared camouflage patterns for the vest texture scripts. Original pattern: no CUP or BWMod files used."""
+import os, subprocess, sys, tempfile
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -32,23 +32,47 @@ def dots(count, radii, wavelength, cut):
                     d.ellipse((x + ox - r, y + oy - r, x + ox + r, y + oy + r), fill=255)
     return np.asarray(im) > 127
 
-# bottom to top: colour, spot attempts, spot radius px, patch size px, threshold (higher = less coverage)
 # Order and colours matched by eye and measurement to in-game screenshots of BWMod gear; no BWMod files used.
 # Texture values are darker and greyer than they look in game: Arma brightens and saturates them.
-GROUND = (51, 54, 44)
-LAYERS = [
-    ((38, 42, 35), 14000, (6, 16), 260, 0.35),    # dark green
-    ((89, 90, 62), 15000, (5, 14), 300, 0.75),    # light green, in speckled clusters
-    ((67, 47, 38), 13000, (6, 15), 240, 0.75),    # red-brown
-    ((51, 54, 44), 5000, (4, 9), 300, 0.90),      # grey-green specks breaking up the patches
-    ((27, 26, 26), 12000, (5, 13), 220, 1.05),    # charcoal
-    ((89, 90, 62), 2600, (4, 8), 330, 0.60),      # loose light dots
-]
+# layers, bottom to top: colour, spot attempts, spot radius px, patch size px, threshold (higher = less coverage)
+CAMOS = {
+    "flecktarn": dict(
+        hardware=(33, 34, 29), webbing=(40, 42, 34), velcro=(37, 40, 31), ground=(51, 54, 44), layers=[
+            ((38, 42, 35), 14000, (6, 16), 260, 0.35),    # dark green
+            ((89, 90, 62), 15000, (5, 14), 300, 0.75),    # light green, in speckled clusters
+            ((67, 47, 38), 13000, (6, 15), 240, 0.75),    # red-brown
+            ((51, 54, 44), 5000, (4, 9), 300, 0.90),      # grey-green specks breaking up the patches
+            ((27, 26, 26), 12000, (5, 13), 220, 1.05),    # charcoal
+            ((89, 90, 62), 2600, (4, 8), 330, 0.60),      # loose light dots
+        ]),
+    "tropentarn": dict(
+        hardware=(104, 95, 79), webbing=(120, 111, 93), velcro=(110, 102, 85), ground=(142, 131, 112), layers=[
+            ((86, 67, 47), 12000, (7, 17), 230, 0.75),    # brown
+            ((86, 67, 47), 1800, (6, 11), 330, 0.40),     # loose brown spots
+            ((64, 67, 51), 12000, (6, 15), 300, 1.55),    # green, in a few dense clusters
+        ]),
+    "multitarn": dict(
+        hardware=(46, 48, 35), webbing=(58, 60, 40), velcro=(54, 57, 39), ground=(134, 125, 103), layers=[
+            ((104, 102, 92), 13000, (7, 17), 280, 0.85),  # grey
+            ((60, 66, 47), 12000, (6, 16), 260, 0.75),    # dark green
+            ((99, 111, 64), 12000, (6, 16), 240, 0.75),   # light green
+            ((78, 63, 42), 11000, (6, 15), 220, 0.75),    # brown
+            ((134, 125, 103), 4000, (5, 11), 260, 0.80),  # sand breaking up the patches
+            ((152, 147, 129), 1500, (4, 8), 200, 1.10),   # loose pale dots
+        ]),
+}
 
-def pattern(scale=1.0):
+def camos():
+    """The camouflages named on the command line, or all. Each starts from the same random state, so it can be made alone."""
+    global rng
+    for name in sys.argv[1:] or CAMOS:
+        rng = np.random.default_rng(1990)
+        yield name, CAMOS[name]
+
+def pattern(camo, scale=1.0):
     """The flat camo. scale shrinks or grows spots to suit how large the model shows the texture."""
-    img = np.empty((SIZE, SIZE, 3), np.float32); img[:] = GROUND
-    for colour, count, radii, patch, cut in LAYERS:
+    img = np.empty((SIZE, SIZE, 3), np.float32); img[:] = camo["ground"]
+    for colour, count, radii, patch, cut in camo["layers"]:
         img[dots(round(count * (SIZE / 2048) ** 2 / scale ** 2), (radii[0] * scale, radii[1] * scale), patch * scale, cut)] = colour
     return img
 
@@ -73,8 +97,9 @@ def webbing(img, rows, colour):
         img = img * (1 - 0.45 * shadow) * (1 - inside) + strap * inside
     return img
 
-def save(img, name, preview=None, hole=None):
-    """Adds a faint weave and fading, then writes addons/<name>.paa. hole: polygon to leave fully transparent."""
+def save(img, name, hole=None):
+    """Adds a faint weave and fading, then writes addons/<name>.paa. hole: polygon to leave fully transparent.
+    With the variable PREVIEW set to a folder, also saves a PNG there."""
     weave = np.where((xx // 2 + yy // 2) % 2, 1.025, 0.975)
     img = img.copy(); img *= (weave * (1 + 0.02 * noise(1.2) + 0.025 * noise(600)))[..., None]
     out = Image.fromarray(img.clip(0, 255).astype(np.uint8)); dst = os.path.join(ADDONS, *name.split("/")) + ".paa"
@@ -83,5 +108,5 @@ def save(img, name, preview=None, hole=None):
     with tempfile.TemporaryDirectory() as t:
         png = os.path.join(t, os.path.basename(name) + ".png"); out.save(png)
         subprocess.run([PAA, png, dst], check=True, capture_output=True)
-    if preview: out.save(preview)
+    if "PREVIEW" in os.environ: out.save(os.path.join(os.environ["PREVIEW"], os.path.basename(name) + ".png"))
     print(os.path.basename(dst), os.path.getsize(dst))

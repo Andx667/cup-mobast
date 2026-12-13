@@ -27,6 +27,6 @@ class CfgMods {
         hideName = 1;
         actionName = "GitHub";
         action = "https://github.com/Andx667/cup-flecktarn-vests";
-        description = "CUP's JPC, CPC and Osprey Mk4 plate carriers in German Flecktarn.";
+        description = "CUP's JPC, CPC and Osprey Mk4 plate carriers in Flecktarn, Tropentarn and Multitarn.";
     };
 };

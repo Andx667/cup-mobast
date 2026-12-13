@@ -1,14 +1,16 @@
-"""Flecktarn textures for the CUP Osprey Mk4: carrier + belt + groin ('camo1') and pouches ('camo2', 'camo4').
-Original pattern: no CUP pixels are used, only positions read off the in-game grid test and CUP's own layout."""
-import os, sys
+"""Camouflage textures for the CUP Osprey Mk4: carrier + belt + groin ('camo1') and pouches ('camo2', 'camo4').
+Original pattern: no CUP pixels are used, only positions read off the in-game grid test and CUP's own layout.
+Usage: python tools/make_mk4.py [camo ...], all of them by default"""
+import os
 os.environ["FLECK_SIZE"] = "4096"
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
-from flecktarn import SIZE, pattern, save, webbing, wobble
+from flecktarn import SIZE, camos, pattern, save, webbing, wobble
 VIEW = 1932    # all positions below are in pixels of a 1932 px wide view of the texture
 SCALE = 0.80    # the Mk4 shows its texture about 2.5x larger than the JPC; 4096 px makes up for 2x of that
-HARDWARE, WEBBING, VELCRO = (33, 34, 29), (40, 42, 34), (37, 40, 31)
-FLAG = (21, 21, 20), (58, 39, 33), (84, 76, 53)    # black, red, gold: far duller than the goal, as Arma makes them much more vivid
+# black, red, gold: far duller than the goal, as Arma makes them much more vivid
+FLAG = dict(flecktarn=((21, 21, 20), (58, 39, 33), (84, 76, 53)), tropentarn=((50, 46, 40), (84, 63, 51), (130, 115, 84)),
+            multitarn=((27, 27, 23), (61, 45, 36), (94, 85, 59)))
 
 def box(x1, y1, x2, y2): return ((x1, y1), (x2, y1), (x2, y2), (x1, y2))
 def row(x1, y1, x2, y2, *stitches): return box(x1, y1, x2, y2), stitches
@@ -96,22 +98,22 @@ def mask(shapes, blur):
 
 def scaled(points): return [(x * SIZE / VIEW, y * SIZE / VIEW) for x, y in points]
 
-def flag(img, corners):
+def flag(img, corners, colours):
     """Sews a flag patch onto the cloth: three stripes inside a narrow stitched rim, with a soft shadow around it."""
     x1, y1, x2, y2 = corners; rim = 2; stripe = (y2 - y1 - 2 * rim) / 3
     img = img * (1 - 0.5 * mask([box(x1, y1 + 1, x2, y2 + 1)], 5))
-    for shape, colour in ((box(x1, y1, x2, y2), FLAG[0]), *((box(x1 + rim, y1 + rim + i * stripe, x2 - rim, y1 + rim + (i + 1) * stripe), c) for i, c in enumerate(FLAG))):
+    for shape, colour in ((box(x1, y1, x2, y2), colours[0]), *((box(x1 + rim, y1 + rim + i * stripe, x2 - rim, y1 + rim + (i + 1) * stripe), c) for i, c in enumerate(colours))):
         m = mask([shape], 1)
         img = img * (1 - m) + np.array(colour, np.float32) * m
     return img
 
 fuzz = np.random.default_rng(7).normal(1, 0.09, (SIZE, SIZE, 1)).astype(np.float32)
-for name, part in (("mk4_carrier", EQUIP), ("mk4_pouches", GEAR)):
-    img = wobble(pattern(SCALE))
-    for shapes, colour, texture in ((None, HARDWARE, 1), (part["plain"], HARDWARE, 1), (part["velcro"], VELCRO, fuzz)):
-        m = 1 - mask(part["camo"], 1) if shapes is None else mask(shapes, 1)
-        img = img * (1 - m) + np.array(colour, np.float32) * texture * m
-    img = webbing(img, [(scaled(q), [s * SIZE / VIEW for s in st]) for q, st in part["rows"]], WEBBING)
-    if "flag" in part: img = flag(img, part["flag"])
-    save(img.astype(np.float32), f"mk4/data/{name}_flecktarn_co", os.path.join(sys.argv[1], name + ".png") if sys.argv[1:] else None,
-         hole=scaled(part["hole"]) if "hole" in part else None)
+for name, camo in camos():
+    for sheet, part in (("mk4_carrier", EQUIP), ("mk4_pouches", GEAR)):
+        img = wobble(pattern(camo, SCALE))
+        for shapes, colour, texture in ((None, "hardware", 1), (part["plain"], "hardware", 1), (part["velcro"], "velcro", fuzz)):
+            m = 1 - mask(part["camo"], 1) if shapes is None else mask(shapes, 1)
+            img = img * (1 - m) + np.array(camo[colour], np.float32) * texture * m
+        img = webbing(img, [(scaled(q), [s * SIZE / VIEW for s in st]) for q, st in part["rows"]], camo["webbing"])
+        if "flag" in part: img = flag(img, part["flag"], FLAG[name])
+        save(img.astype(np.float32), f"mk4/data/{sheet}_{name}_co", hole=scaled(part["hole"]) if "hole" in part else None)

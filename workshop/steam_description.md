@@ -1,6 +1,6 @@
 # CUP Flecktarn Vests
 
-**CUP Flecktarn Vests** (CFV) adds CUP's JPC, CPC and Osprey Mk4 plate carriers in German Flecktarn: 32 vests for every role from rifleman to medic.
+**CUP Flecktarn Vests** (CFV) adds CUP's JPC, CPC and Osprey Mk4 plate carriers in the Bundeswehr's Flecktarn, Tropentarn and Multitarn: 32 vests in three camouflages, for every role from rifleman to medic.
 
 This is an unofficial add-on and not part of CUP. Please don't report problems with it to the CUP team.
 
@@ -11,15 +11,16 @@ This is an unofficial add-on and not part of CUP. Please don't report problems w
 
 # Features
 
-- **JPC**: 11 vests with CUP's own Flecktarn
-- **CPC**: 12 vests with a new Flecktarn carrier
-- **Osprey Mk4**: 9 vests with new Flecktarn carrier and pouches, as a stand-in for the Bundeswehr's MOBAST, with a subdued German flag on the chest
+- **JPC**: 11 vests. Flecktarn is CUP's own, Tropentarn and Multitarn are new
+- **CPC**: 12 vests with a new camouflage carrier
+- **Osprey Mk4**: 9 vests with new camouflage carrier and pouches, as a stand-in for the Bundeswehr's MOBAST, with a subdued German flag on the chest
+- Every vest in Flecktarn, Tropentarn and Multitarn, matched to BWMod's uniforms
 - Same protection, weight and capacity as CUP's originals
 - English and German names, an inventory picture for every vest
 
-You find them in the arsenal as "JPC Flecktarn", "CPC Flecktarn" and "Osprey Mk4 Flecktarn".
+You find them in the arsenal as "JPC", "CPC" and "Osprey Mk4", followed by the camouflage.
 
-*Uniform and helmet in the pictures are from [BWMod](https://steamcommunity.com/sharedfiles/filedetails/?id=1200127537) and not part of this mod.*
+*Uniforms and helmets in the pictures are from [BWMod](https://steamcommunity.com/sharedfiles/filedetails/?id=1200127537) and not part of this mod.*
 
 # Credits
 
