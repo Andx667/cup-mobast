@@ -12,7 +12,7 @@
             QPATHTOF(data\cirasclassic_accessories_flecktarn_co.paa)
         };
         class ItemInfo: ItemInfo {
-            MOBAST_LOAD;
+            MOBAST_LOAD(100,190);
         };
     };
 
@@ -26,7 +26,7 @@
             QPATHTOF(data\cirasclassic_pouches_flecktarn_co.paa)
         };
         class ItemInfo: ItemInfo {
-            MOBAST_LOAD;
+            MOBAST_LOAD(96,170);
         };
     };
 
@@ -41,7 +41,7 @@
             QPATHTOF(data\cirasclassic_accessories_flecktarn_co.paa)
         };
         class ItemInfo: ItemInfo {
-            MOBAST_LOAD;
+            MOBAST_LOAD(98,180);
         };
     };
 
@@ -56,7 +56,7 @@
             QPATHTOF(data\cirasclassic_accessories_flecktarn_co.paa)
         };
         class ItemInfo: ItemInfo {
-            MOBAST_LOAD;
+            MOBAST_LOAD(84,110);
         };
     };
 
@@ -70,6 +70,6 @@
             QPATHTOF(data\cirasclassic_pouches_flecktarn_co.paa)
         };
         class ItemInfo: ItemInfo {
-            MOBAST_LOAD;
+            MOBAST_LOAD(70,40);
         };
     };
