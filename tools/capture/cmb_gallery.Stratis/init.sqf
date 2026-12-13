@@ -81,7 +81,7 @@ setApertureNew [138, 138, 138, 1];
     ["cirasclassic", ["cmb_cirasclassic_crew_flecktarn", "cmb_cirasclassic_tl_flecktarn", "cmb_cirasclassic_grenadier_flecktarn", "cmb_cirasclassic_patrol_flecktarn", "cmb_cirasclassic_empty_flecktarn"]],
     ["tropentarn", ["cmb_ciras_light_tropentarn", "cmb_cirasclassic_grenadier_tropentarn", "cmb_ciras_full_tropentarn", "cmb_cirasclassic_crew_tropentarn", "cmb_cirasclassic_tl_tropentarn"]],
     ["multitarn", ["cmb_ciras_light_multitarn", "cmb_cirasclassic_grenadier_multitarn", "cmb_ciras_full_multitarn", "cmb_cirasclassic_crew_multitarn", "cmb_cirasclassic_tl_multitarn"]],
-    ["cfp", ["cmb_lbt6094_rifleman_flecktarn", "cmb_lbt6094_machinegunner_flecktarn", "cmb_lbt6094_engineer_flecktarn", "cmb_hydration_pack_flecktarn"]]
+    ["cfp", ["cmb_lbt6094_rifleman_flecktarn", "cmb_lbt6094_machinegunner_flecktarn", "cmb_lbt6094_breacher_flecktarn", "cmb_hydration_pack_flecktarn"]]
 ];
 
 diag_log text "CMB_DONE";

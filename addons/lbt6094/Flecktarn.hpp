@@ -20,8 +20,8 @@
     class CFP_LBT6094_breacher_OGA_OD: Vest_Camo_Base {
         class ItemInfo;
     };
-    class GVAR(engineer_flecktarn): CFP_LBT6094_breacher_OGA_OD {
-        VEST_COMMON(engineer_flecktarn);
+    class GVAR(breacher_flecktarn): CFP_LBT6094_breacher_OGA_OD {
+        VEST_COMMON(breacher_flecktarn);
         hiddenSelectionsTextures[] = {
             QPATHTOF(data\lbt6094_chestrig_flecktarn_co.paa),
             QPATHTOF(data\lbt6094_belt_flecktarn_co.paa),

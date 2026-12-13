@@ -11,7 +11,7 @@ class CfgPatches {
         units[] = {};
         weapons[] = {
             QGVAR(machinegunner_flecktarn),
-            QGVAR(engineer_flecktarn),
+            QGVAR(breacher_flecktarn),
             QGVAR(rifleman_flecktarn)
         };
         VERSION_CONFIG;

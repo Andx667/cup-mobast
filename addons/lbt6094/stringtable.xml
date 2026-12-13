@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project name="cmb">
     <Package name="lbt6094">
-        <Key ID="STR_cmb_lbt6094_engineer_flecktarn">
-            <English>MOBAST (Flecktarn) Engineer</English>
-            <German>MOBAST (Flecktarn) Pionier</German>
+        <Key ID="STR_cmb_lbt6094_breacher_flecktarn">
+            <English>MOBAST (Flecktarn) Breacher</English>
+            <German>MOBAST (Flecktarn) Breacher</German>
         </Key>
         <Key ID="STR_cmb_lbt6094_machinegunner_flecktarn">
             <English>MOBAST (Flecktarn) Machine Gunner</English>
