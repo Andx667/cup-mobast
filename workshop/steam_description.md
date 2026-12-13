@@ -1,6 +1,6 @@
 # CUP Flecktarn Vests
 
-**CUP Flecktarn Vests** (CFV) adds CUP's CPC and CIRAS plate carriers in the Bundeswehr's Flecktarn, Tropentarn and Multitarn: 21 vests in three camouflages, for every role from rifleman to medic, and a small backpack to match.
+**CUP Flecktarn Vests** (CFV) adds CUP's CPC and CIRAS plate carriers in the Bundeswehr's Flecktarn, Tropentarn and Multitarn: 21 vests in three camouflages, for every role from rifleman to medic, and three backpacks to match.
 
 This is an unofficial add-on and not part of CUP. Please don't report problems with it to the CUP team.
 
@@ -14,7 +14,7 @@ This is an unofficial add-on and not part of CUP. Please don't report problems w
 - **CPC**: 12 vests with a new camouflage carrier
 - **CIRAS**: 4 vests as the Bundeswehr wears it: carrier in plain Steingrau-Oliv (RAL 7013), pouches in camouflage, with a subdued German flag on the chest
 - **CIRAS Classic**: 5 vests on CUP's older CIRAS, in the same colours: team leader, patrol, grenadier, vehicle crew and empty
-- **Scout Pack**: CUP's small Czech backpack in all three camouflages
+- **Backpacks**: CUP's small Scout Pack and its Kombat Pack, with and without radio, in all three camouflages
 - Every vest in Flecktarn, Tropentarn and Multitarn, matched to BWMod's uniforms
 - Same protection, weight and capacity as CUP's originals
 - English and German names, an inventory picture for every vest

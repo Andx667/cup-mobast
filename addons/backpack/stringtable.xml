@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project name="cfv">
     <Package name="backpack">
+        <Key ID="STR_cfv_backpack_kombat_flecktarn">
+            <English>Kombat Pack Flecktarn</English>
+            <German>Kampfrucksack Flecktarn</German>
+        </Key>
+        <Key ID="STR_cfv_backpack_kombat_multitarn">
+            <English>Kombat Pack Multitarn</English>
+            <German>Kampfrucksack Multitarn</German>
+        </Key>
+        <Key ID="STR_cfv_backpack_kombat_radio_flecktarn">
+            <English>Kombat Pack Flecktarn (Radio)</English>
+            <German>Kampfrucksack Flecktarn (Funk)</German>
+        </Key>
+        <Key ID="STR_cfv_backpack_kombat_radio_multitarn">
+            <English>Kombat Pack Multitarn (Radio)</English>
+            <German>Kampfrucksack Multitarn (Funk)</German>
+        </Key>
+        <Key ID="STR_cfv_backpack_kombat_radio_tropentarn">
+            <English>Kombat Pack Tropentarn (Radio)</English>
+            <German>Kampfrucksack Tropentarn (Funk)</German>
+        </Key>
+        <Key ID="STR_cfv_backpack_kombat_tropentarn">
+            <English>Kombat Pack Tropentarn</English>
+            <German>Kampfrucksack Tropentarn</German>
+        </Key>
         <Key ID="STR_cfv_backpack_scout_flecktarn">
             <English>Scout Pack Flecktarn</English>
             <German>Kleiner Rucksack Flecktarn</German>

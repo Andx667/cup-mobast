@@ -6,14 +6,14 @@
 
 __Requires__ [CUP Units](https://steamcommunity.com/sharedfiles/filedetails/?id=497661914), which itself needs [CUP Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=497660133) and [CBA_A3](https://steamcommunity.com/sharedfiles/filedetails/?id=450814997).
 
-__CUP Flecktarn Vests__ (CFV) adds CUP's CPC and CIRAS plate carriers in the Bundeswehr's Flecktarn, Tropentarn and Multitarn: 21 vests in three camouflages, for every role from rifleman to medic, and a small backpack to match. It is an unofficial add-on and not part of CUP.
+__CUP Flecktarn Vests__ (CFV) adds CUP's CPC and CIRAS plate carriers in the Bundeswehr's Flecktarn, Tropentarn and Multitarn: 21 vests in three camouflages, for every role from rifleman to medic, and three backpacks to match. It is an unofficial add-on and not part of CUP.
 
 ## Features
 
 - **CPC**: 12 vests with a new camouflage carrier
 - **CIRAS**: 4 vests as the Bundeswehr wears it: carrier in plain Steingrau-Oliv (RAL 7013), pouches in camouflage, with a subdued German flag on the chest
 - **CIRAS Classic**: 5 vests on CUP's older CIRAS, in the same colours: team leader, patrol, grenadier, vehicle crew and empty
-- **Scout Pack**: CUP's small Czech backpack in all three camouflages
+- **Backpacks**: CUP's small Scout Pack and its Kombat Pack, with and without radio, in all three camouflages
 - Every vest in Flecktarn, Tropentarn and Multitarn, matched to BWMod's uniforms
 - Same protection, weight and capacity as CUP's originals
 - English and German names, an inventory picture for every vest
@@ -34,7 +34,7 @@ Classnames are `cfv_<carrier>_<role>_<camouflage>`, for example `cfv_cpc_tl_belt
 | `cfv_ciras_` | `full`, `patrol` (no front pouch), `light` (no front and back pouches), `light_noptt` (also no push-to-talk units) |
 | `cfv_cirasclassic_` | `tl`, `patrol`, `grenadier`, `crew`, `empty` |
 
-The backpack is `cfv_backpack_scout_<camouflage>`.
+Backpacks are `cfv_backpack_<type>_<camouflage>`, with the types `scout`, `kombat` and `kombat_radio`.
 
 ## Contributing
 

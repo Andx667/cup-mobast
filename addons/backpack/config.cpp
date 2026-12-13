@@ -9,8 +9,14 @@ class CfgPatches {
         requiredAddons[] = {"cfv_main", "CUP_Weapons_Backpacks"};
         units[] = {
             QGVAR(scout_flecktarn),
+            QGVAR(kombat_flecktarn),
+            QGVAR(kombat_radio_flecktarn),
             QGVAR(scout_tropentarn),
-            QGVAR(scout_multitarn)
+            QGVAR(kombat_tropentarn),
+            QGVAR(kombat_radio_tropentarn),
+            QGVAR(scout_multitarn),
+            QGVAR(kombat_multitarn),
+            QGVAR(kombat_radio_multitarn)
         };
         weapons[] = {};
         VERSION_CONFIG;

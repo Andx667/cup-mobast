@@ -102,7 +102,7 @@ def save(img, name, hole=None):
     With the variable PREVIEW set to a folder, also saves a PNG there."""
     weave = np.where((xx // 2 + yy // 2) % 2, 1.025, 0.975)
     grain = weave * (1 + 0.02 * noise(1.2) + 0.025 * noise(600))
-    img = img * np.tile(grain, (1, img.shape[1] // SIZE))[..., None]    # img may be several sheets side by side
+    img = img * np.tile(grain, (1, img.shape[1] // SIZE))[:img.shape[0], :, None]    # img may be several sheets side by side, or lower than wide
     out = Image.fromarray(img.clip(0, 255).astype(np.uint8)); dst = os.path.join(ADDONS, *name.split("/")) + ".paa"
     if hole:
         alpha = Image.new("L", out.size, 255); ImageDraw.Draw(alpha).polygon(hole, fill=0); out.putalpha(alpha)
