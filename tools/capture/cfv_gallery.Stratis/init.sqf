@@ -71,12 +71,12 @@ setApertureNew [110, 110, 110, 1];
     } forEach [["", 5.4, 1.45]];
     { deleteVehicle _x } forEach _units;
 } forEach [
-    ["jpc", ["cfv_jpc_medical_belt_flecktarn", "cfv_jpc_tl_flecktarn", "cfv_jpc_light_belt_flecktarn", "cfv_jpc_weapons_flecktarn", "cfv_jpc_communications_belt_flecktarn"]],
+    ["overview", ["cfv_cpc_light_flecktarn", "cfv_ciras_full_flecktarn", "cfv_cpc_tl_flecktarn"]],
     ["cpc", ["cfv_cpc_medical_belt_flecktarn", "cfv_cpc_tl_flecktarn", "cfv_cpc_light_flecktarn", "cfv_cpc_weapons_flecktarn", "cfv_cpc_communications_belt_flecktarn"]],
-    ["mk4", ["cfv_mk4_medic_flecktarn", "cfv_mk4_scout_flecktarn", "cfv_mk4_rifleman_flecktarn", "cfv_mk4_grenadier_flecktarn", "cfv_mk4_officer_flecktarn"]],
-    ["overview", ["cfv_jpc_tl_flecktarn", "cfv_cpc_light_flecktarn", "cfv_mk4_automaticrifleman_flecktarn"]],
-    ["tropentarn", ["cfv_jpc_light_belt_tropentarn", "cfv_cpc_light_tropentarn", "cfv_mk4_automaticrifleman_tropentarn", "cfv_jpc_tl_tropentarn", "cfv_mk4_grenadier_tropentarn"]],
-    ["multitarn", ["cfv_jpc_light_belt_multitarn", "cfv_cpc_light_multitarn", "cfv_mk4_automaticrifleman_multitarn", "cfv_jpc_tl_multitarn", "cfv_mk4_grenadier_multitarn"]]
+    ["ciras", ["cfv_ciras_light_flecktarn", "cfv_ciras_full_flecktarn", "cfv_ciras_patrol_flecktarn", "cfv_ciras_light_noptt_flecktarn"]],
+    ["cirasclassic", ["cfv_cirasclassic_crew_flecktarn", "cfv_cirasclassic_tl_flecktarn", "cfv_cirasclassic_grenadier_flecktarn", "cfv_cirasclassic_patrol_flecktarn", "cfv_cirasclassic_empty_flecktarn"]],
+    ["tropentarn", ["cfv_ciras_light_tropentarn", "cfv_cpc_light_tropentarn", "cfv_ciras_full_tropentarn", "cfv_cpc_tl_tropentarn", "cfv_cirasclassic_tl_tropentarn"]],
+    ["multitarn", ["cfv_ciras_light_multitarn", "cfv_cpc_light_multitarn", "cfv_ciras_full_multitarn", "cfv_cpc_tl_multitarn", "cfv_cirasclassic_tl_multitarn"]]
 ];
 
 diag_log text "CFV_DONE";

@@ -4,11 +4,11 @@ Usage: python tools/make_cpc.py [camo ...], all of them by default"""
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 from flecktarn import SIZE, camos, pattern, save, webbing, wobble, xx, yy
-# CUP's CPC material reflects twice as much light as the JPC's and Mk4's and adds a blue-grey shine. This paints against both.
+# CUP's CPC material reflects a lot of light and adds a blue-grey shine. This paints against both.
 # The shine greys out dark cloth much more than light cloth, so Flecktarn needs stronger colours than the other two.
 BRIGHTNESS, SHINE = 0.76, 7
 COLOUR = dict(flecktarn=(1.4, (1.04, 1.0, 0.90)), tropentarn=(1.0, (1.0, 1.0, 0.97)), multitarn=(1.08, (0.99, 1.0, 0.94)))    # saturation, tint
-SCALE = 0.72    # the CPC shows its texture about 1.4x larger than the JPC
+SCALE = 0.72
 CAMO = [    # x1, y1, x2, y2 of the cloth panels; everything else stays plain dark
     (36, 16, 712, 500), (700, 130, 1285, 676),       # front, front flap
     (1335, 20, 1936, 870),                           # back
