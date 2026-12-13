@@ -5,7 +5,6 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 from flecktarn import SIZE, camos, pattern, save, webbing, wobble, xx, yy
 SCALE = 0.9
-# CUP's material is bright, but without the grey shine of the CPC's.
 COLOUR = dict(flecktarn=(0.92, 0.85), tropentarn=(1.0, 0.79), multitarn=(0.95, 0.78))    # saturation, brightness
 PLASTIC = (24, 25, 24)
 CLOTH = (0, 1180, 1490, 2048)    # the pack uses only this and the straps; CUP's other gear on the sheet isn't part of it

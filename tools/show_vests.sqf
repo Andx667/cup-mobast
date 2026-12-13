@@ -1,5 +1,5 @@
 // Debug console (in preview, local exec): every vest of one carrier and camouflage on a soldier, near row facing you, far row facing away.
-// Set the carrier ("cpc", "ciras", "cirasclassic") and camouflage ("Fleck", "Tropen", "Multi") here. Run again to reset.
+// Set the carrier ("ciras", "cirasclassic") and camouflage ("Fleck", "Tropen", "Multi") here. Run again to reset.
 // Wears BWMod's matching uniform if BWMod is loaded.
 private _carrier = "ciras";
 private _camo = "Fleck";

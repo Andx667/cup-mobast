@@ -27,6 +27,6 @@ class CfgMods {
         hideName = 1;
         actionName = "GitHub";
         action = "https://github.com/Andx667/cup-mobast";
-        description = "The Bundeswehr's MOBAST vest system, recreated with CUP's CIRAS, and a fictional CPC, in Flecktarn, Tropentarn and Multitarn.";
+        description = "The Bundeswehr's MOBAST vest system, recreated with CUP's CIRAS in Flecktarn, Tropentarn and Multitarn.";
     };
 };

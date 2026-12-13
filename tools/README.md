@@ -4,7 +4,6 @@ Python 3.12 with `numpy` and `pillow`, and Arma 3 Tools for `ImageToPAA` (set `A
 
 | Script | What it does |
 | --- | --- |
-| `make_cpc.py [CAMO ...]` | CPC carrier texture |
 | `make_ciras.py [CAMO ...]` | CIRAS and CIRAS Classic: carrier, pouches, gear and German flag |
 | `make_backpack.py [CAMO ...]` | Scout Pack and Kombat Pack textures |
 | `flecktarn.py` | The three patterns with their colours, and the painting functions all of them use |
@@ -18,7 +17,7 @@ Python 3.12 with `numpy` and `pillow`, and Arma 3 Tools for `ImageToPAA` (set `A
 
 ## After changing a texture
 
-1. `python tools/make_cpc.py` or `make_ciras.py`. Without a name (`flecktarn`, `tropentarn`, `multitarn`) they make every camouflage. Set the variable `PREVIEW` to a folder to get PNGs as well
+1. `python tools/make_ciras.py` or `make_backpack.py`. Without a name (`flecktarn`, `tropentarn`, `multitarn`) they make every camouflage. Set the variable `PREVIEW` to a folder to get PNGs as well
 2. `hemtt dev`
 3. `python tools/capture/capture.py OUT_DIR`, then `python tools/capture/build_icons.py OUT_DIR --sheets-only`, and look at `OUT_DIR/overview_front.png` and `overview_back.png`
 4. Delete the `data/ui` pictures of the changed vests and run `hemtt photoshoot`

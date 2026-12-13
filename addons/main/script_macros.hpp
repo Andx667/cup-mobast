@@ -1,8 +1,5 @@
 #include "\x\cba\addons\main\script_macros_common.hpp"
 
-// Textures that stay in CUP Units: this mod points to them and ships no copies
-#define CUP_GEAR(file) QUOTE(\CUP\Creatures\People\Military\CUP_Creatures_People_Military_USMC\data\cpc\file)
-
 // What every vest sets. role: class name, stringtable key and icon name in one
 #define VEST_COMMON(role) \
     author = AUTHOR; \
@@ -17,3 +14,25 @@
 #define MOBAST_LOAD(weight,capacity) \
     mass = weight; \
     containerClass = QUOTE(Supply##capacity)
+
+// Armour level III, with the values of the other vests: for vests whose armour differs from that.
+#define HIT_LEVEL_III(part) \
+    class part { \
+        hitpointName = QUOTE(Hit##part); \
+        armor = 16; \
+        passThrough = 0.3; \
+    }
+#define MOBAST_ITEMINFO(weight,capacity) \
+    descriptionShort = "$STR_A3_SP_AL_III"; \
+    class ItemInfo: ItemInfo { \
+        MOBAST_LOAD(weight,capacity); \
+        class HitpointsProtectionInfo { \
+            HIT_LEVEL_III(Chest); \
+            HIT_LEVEL_III(Diaphragm); \
+            HIT_LEVEL_III(Abdomen); \
+            class Body { \
+                hitpointName = "HitBody"; \
+                passThrough = 0.3; \
+            }; \
+        }; \
+    }

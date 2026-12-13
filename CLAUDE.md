@@ -11,7 +11,7 @@ Arma 3 mod that adds Flecktarn, Tropentarn and Multitarn versions of plate carri
 ## Guidelines
 
 1. Smallest change that solves the problem; match the surrounding files.
-2. Inherit from CUP's vest and override only names, picture and textures. Weight and capacity stay CUP's, except for the MOBAST vests (`ciras`, `cirasclassic`): counted from the pouches on the model, see `MOBAST_LOAD`. Armour is level III (16, pass-through 0.3) on every vest; only `ciras` needs an override for that.
+2. Inherit from CUP's vest and override only names, picture and textures. Weight and capacity of the vests are counted from the pouches on the model, see `MOBAST_LOAD`. Armour is level III (16, pass-through 0.3) on every vest; `MOBAST_ITEMINFO` sets it where the original differs.
 3. User-facing text only via `stringtable.xml`, English and German.
 4. Every vest goes into `weapons[]` of its addon's `CfgPatches`, every backpack into `units[]`.
 
