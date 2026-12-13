@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="cmb">
+    <Package name="hydration">
+        <Key ID="STR_cmb_hydration_pack_flecktarn">
+            <English>Hydration Pack Flecktarn</English>
+            <German>Trinkrucksack Flecktarn</German>
+        </Key>
+    </Package>
+</Project>
