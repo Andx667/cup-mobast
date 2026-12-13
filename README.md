@@ -6,19 +6,23 @@
 
 __Requires__ [CUP Units](https://steamcommunity.com/sharedfiles/filedetails/?id=497661914), which itself needs [CUP Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=497660133) and [CBA_A3](https://steamcommunity.com/sharedfiles/filedetails/?id=450814997).
 
-__CUP MOBAST__ recreates the Bundeswehr's modular vest system MOBAST with CUP's CIRAS plate carriers. Everything comes in Flecktarn, Tropentarn and Multitarn: 9 vests per camouflage and three backpacks to match. It is an unofficial add-on and not part of CUP.
+__Optional__: [Community Factions Project](https://steamcommunity.com/sharedfiles/filedetails/?id=1369691841) (CFP) with [CUP Vehicles](https://steamcommunity.com/sharedfiles/filedetails/?id=541888371). It adds three more vests and a hydration pack. Without it they are simply not there.
+
+__CUP MOBAST__ recreates the Bundeswehr's modular vest system MOBAST with CUP's CIRAS plate carriers. It has 9 vests and three backpacks, each in Flecktarn, Tropentarn and Multitarn. With CFP loaded there are three more vests and a hydration pack, so far only in Flecktarn. It is an unofficial add-on and not part of CUP.
 
 ## Features
 
 - **MOBAST**: 9 vests on CUP's two CIRAS models, in the Bundeswehr's colours: carrier in plain Steingrau-Oliv (RAL 7013), pouches in camouflage, with a subdued German flag on the chest. Team leader, grenadier, vehicle crew and six variants with different pouches
 - **Backpacks**: CUP's small Scout Pack and its Kombat Pack, with and without radio, in all three camouflages
-- Every vest in Flecktarn, Tropentarn and Multitarn, matched to BWMod's uniforms
+- **With CFP**: Machine Gunner, Breacher and Rifleman on its LBT6094 carrier, and its Camelbak as Hydration Pack, in Flecktarn
+- All camouflage is matched to BWMod's uniforms
 - Every vest has armour level III. The more pouches a vest has, the more it carries and weighs
-- English and German names, an inventory picture for every vest
+- English and German names, an inventory picture for every vest and backpack
 
 ![Flecktarn](./img/gallery_1_overview.jpg)
 ![Tropentarn](./img/gallery_4_tropentarn.jpg)
 ![Multitarn](./img/gallery_5_multitarn.jpg)
+![With CFP: Rifleman, Machine Gunner, Breacher, Hydration Pack](./img/gallery_6_cfp.jpg)
 
 *Uniforms and helmets in the pictures are from [BWMod](https://steamcommunity.com/sharedfiles/filedetails/?id=1200127537) and not part of this mod.*
 
@@ -30,8 +34,9 @@ Classnames are `cmb_<carrier>_<role>_<camouflage>`, for example `cmb_cirasclassi
 | --- | --- |
 | `cmb_ciras_` (MOBAST) | `full` (Variant 1), `patrol` (Variant 2, no front pouch), `light` (Variant 3, no front and back pouches), `light_noptt` (Variant 4, also no push-to-talk units) |
 | `cmb_cirasclassic_` (MOBAST) | `tl`, `grenadier`, `crew`, `patrol` (Variant 5), `empty` (Variant 6) |
+| `cmb_lbt6094_` (MOBAST, needs CFP) | `machinegunner`, `breacher`, `rifleman`. Only `flecktarn` |
 
-Backpacks are `cmb_backpack_<type>_<camouflage>`, with the types `scout`, `kombat` and `kombat_radio`.
+Backpacks are `cmb_backpack_<type>_<camouflage>`, with the types `scout`, `kombat` and `kombat_radio`. The hydration pack, which needs CFP, is `cmb_hydration_pack_flecktarn`.
 
 ## Contributing
 
@@ -40,8 +45,9 @@ For new contributors, see the [Contributing Setup & Guidelines](./.github/CONTRI
 ## Credits
 
 - Vest and backpack models: [Community Upgrade Project](https://www.cup-arma3.org/). They stay in CUP Units; this mod only refers to them.
-- All camouflage and the flag: original work, made without CUP or BWMod textures
+- LBT6094 carrier and Camelbak models: [Community Factions Project](https://steamcommunity.com/sharedfiles/filedetails/?id=1369691841). They stay in CFP as well.
+- All camouflage and the flag: original work, made without CUP, CFP or BWMod textures
 
 ## License
 
-The config, scripts and own textures are licensed under the [GNU General Public License v3.0](./LICENSE). CUP's content stays under the [CUP License](http://cup-arma3.org/CUP-License.txt).
+The config, scripts and own textures are licensed under the [GNU General Public License v3.0](./LICENSE). CUP's content stays under the [CUP License](http://cup-arma3.org/CUP-License.txt), and CFP's under its own ([CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)).

@@ -12,3 +12,6 @@ All notable changes to this project are documented in this file. The format is b
 * MOBAST - Add 5 more vests on CUP's older CIRAS, in the same colours by Andx
 * Backpack - Add CUP's Scout Pack and Kombat Pack, with and without radio, in Flecktarn, Tropentarn and Multitarn by Andx
 * MOBAST - Add every vest in Tropentarn and Multitarn, matched to BWMod's uniforms by Andx
+* MOBAST - Add armour level III to every vest, with weight and capacity to match its pouches by Andx
+* MOBAST - Add Machine Gunner, Breacher and Rifleman in Flecktarn, if Community Factions Project is loaded by Andx
+* Hydration Pack - Add a hydration pack in Flecktarn, if Community Factions Project is loaded by Andx
