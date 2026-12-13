@@ -4,6 +4,8 @@
     <img src="./img/logo.png" alt="CUP MOBAST">
 </p>
 
+__Download__: [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855868457)
+
 __Requires__ [CUP Units](https://steamcommunity.com/sharedfiles/filedetails/?id=497661914), which itself needs [CUP Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=497660133) and [CBA_A3](https://steamcommunity.com/sharedfiles/filedetails/?id=450814997).
 
 __Optional__: [Community Factions Project](https://steamcommunity.com/sharedfiles/filedetails/?id=1369691841) (CFP) with [CUP Vehicles](https://steamcommunity.com/sharedfiles/filedetails/?id=541888371). It adds three more vests and a hydration pack. Without it they are simply not there.
