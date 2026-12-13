@@ -6,11 +6,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 ARMA = Path(os.environ.get("A3_DIR", r"E:\SteamLibrary\steamapps\common\Arma 3"))
 MODS = ["@CBA_A3", "@CUP Weapons", "@CUP Units", "@BWMod"]
+OPTIONAL = ["@CUP Vehicles", "@Community Factions Project (CFP)"]    # loaded if installed, for the vests and pack based on CFP
 TIMEOUT = 1200
 
 out = Path(sys.argv[1]).resolve(); out.mkdir(parents=True, exist_ok=True)
 mission = Path(sys.argv[2] if len(sys.argv) > 2 else Path(__file__).parent / "cmb_capture.VR").resolve()
-mods = [str(ARMA / "!Workshop" / m) for m in MODS] + [str(ROOT / ".hemttout" / "dev")]
+mods = [str(ARMA / "!Workshop" / m) for m in MODS + [o for o in OPTIONAL if (ARMA / "!Workshop" / o).is_dir()]] + [str(ROOT / ".hemttout" / "dev")]
 for m in mods:
     if not os.path.isdir(m): sys.exit(f"Mod folder not found: {m}")
 (out / "autotest.cfg").write_text(f'class TestMissions {{\n    class Capture {{\n        campaign = "";\n        mission = "{mission}";\n    }};\n}};\n')

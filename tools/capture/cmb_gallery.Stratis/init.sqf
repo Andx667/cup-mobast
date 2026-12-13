@@ -20,6 +20,8 @@ for "_i" from 0 to 4000 do {
         && { nearestTerrainObjects [_pos, [], 10, false] isEqualTo [] } && { !isOnRoad _pos }) then {
         private _behind = _pos getPos [38, _dir];
         private _trees = count nearestTerrainObjects [_behind, ["TREE", "SMALL TREE"], 24, false] - abs (getTerrainHeightASL _behind - getTerrainHeightASL _pos);
+        private _heights = [-2, 0, 2] apply { getTerrainHeightASL (_pos getPos [_x, _dir + 90]) };
+        _trees = _trees - 40 * (selectMax _heights - selectMin _heights); // the row of soldiers should stand level
         if (_trees > _best) then { _best = _trees; _spot = _pos };
     };
 };
@@ -51,10 +53,13 @@ setApertureNew [110, 110, 110, 1];
         };
         _unit forceAddUniform ("BWA3_Uniform_" + _camo);
         _unit addHeadgear ("BWA3_OpsCore_FastMT_" + _camo);
-        _unit addVest _x;
+        private _isPack = isClass (configFile >> "CfgVehicles" >> _x); // backpacks: worn with a vest, seen from behind
+        _unit addVest ([_x, "cmb_ciras_light_flecktarn"] select _isPack);
+        if (_isPack) then { _unit addBackpack _x };
         _unit setPosATL [_pos select 0, _pos select 1, 0];
-        _unit setDir (_dir + 180 - _side * 8);
+        _unit setDir (_dir + ([180, 0] select _isPack) - _side * 8);
         _unit switchMove "AmovPercMstpSnonWnonDnon";
+        _unit spawn { uiSleep 0.5; _this enableSimulation false }; // keeps them from looking around
         _units pushBack _unit;
     } forEach _vests;
     {
@@ -68,14 +73,15 @@ setApertureNew [110, 110, 110, 1];
         uiSleep 4;
         screenshot format ["gallery_%1%2.png", _name, _suffix];
         uiSleep 0.5;
-    } forEach [["", 5.4, 1.45]];
+    } forEach [["", 5.4 max (1.3 * count _vests), 1.45]]; // further away for larger groups
     { deleteVehicle _x } forEach _units;
 } forEach [
     ["overview", ["cmb_cirasclassic_grenadier_flecktarn", "cmb_ciras_full_flecktarn", "cmb_cirasclassic_tl_flecktarn"]],
     ["ciras", ["cmb_ciras_light_flecktarn", "cmb_ciras_full_flecktarn", "cmb_ciras_patrol_flecktarn", "cmb_ciras_light_noptt_flecktarn"]],
     ["cirasclassic", ["cmb_cirasclassic_crew_flecktarn", "cmb_cirasclassic_tl_flecktarn", "cmb_cirasclassic_grenadier_flecktarn", "cmb_cirasclassic_patrol_flecktarn", "cmb_cirasclassic_empty_flecktarn"]],
     ["tropentarn", ["cmb_ciras_light_tropentarn", "cmb_cirasclassic_grenadier_tropentarn", "cmb_ciras_full_tropentarn", "cmb_cirasclassic_crew_tropentarn", "cmb_cirasclassic_tl_tropentarn"]],
-    ["multitarn", ["cmb_ciras_light_multitarn", "cmb_cirasclassic_grenadier_multitarn", "cmb_ciras_full_multitarn", "cmb_cirasclassic_crew_multitarn", "cmb_cirasclassic_tl_multitarn"]]
+    ["multitarn", ["cmb_ciras_light_multitarn", "cmb_cirasclassic_grenadier_multitarn", "cmb_ciras_full_multitarn", "cmb_cirasclassic_crew_multitarn", "cmb_cirasclassic_tl_multitarn"]],
+    ["cfp", ["cmb_lbt6094_rifleman_flecktarn", "cmb_lbt6094_machinegunner_flecktarn", "cmb_lbt6094_engineer_flecktarn", "cmb_hydration_pack_flecktarn"]]
 ];
 
 diag_log text "CMB_DONE";
