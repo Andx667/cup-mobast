@@ -25,7 +25,7 @@ __CUP Flecktarn Vests__ (CFV) adds CUP's JPC, CPC and Osprey Mk4 plate carriers 
 
 ## Vests
 
-Classnames are `cfv_<carrier>_<role>` in Flecktarn, for example `cfv_jpc_tl_belt`. Add `_tropentarn` or `_multitarn` for the other two, for example `cfv_jpc_tl_belt_tropentarn`.
+Classnames are `cfv_<carrier>_<role>_<camouflage>`, for example `cfv_jpc_tl_belt_flecktarn`. The camouflage is `flecktarn`, `tropentarn` or `multitarn`.
 
 | Carrier | Roles |
 | --- | --- |

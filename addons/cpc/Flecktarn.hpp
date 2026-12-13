@@ -2,8 +2,8 @@
 // The last slot ("Camo2", emptied) is an "S4" patch that CUP's model shows on the ground but not when worn.
 // Included by CfgWeapons.hpp, before the other camouflages: they inherit from these vests.
     class CUP_V_CPC_tl_rngr;
-    class GVAR(tl): CUP_V_CPC_tl_rngr {
-        VEST_COMMON(tl);
+    class GVAR(tl_flecktarn): CUP_V_CPC_tl_rngr {
+        VEST_COMMON(tl_flecktarn);
         descriptionShort = "$STR_A3_SP_AL_III";
         hiddenSelections[] += {"Camo2"};
         hiddenSelectionsTextures[] = {
@@ -19,8 +19,8 @@
     };
 
     class CUP_V_CPC_tlbelt_rngr;
-    class GVAR(tl_belt): CUP_V_CPC_tlbelt_rngr {
-        VEST_COMMON(tl_belt);
+    class GVAR(tl_belt_flecktarn): CUP_V_CPC_tlbelt_rngr {
+        VEST_COMMON(tl_belt_flecktarn);
         descriptionShort = "$STR_A3_SP_AL_III";
         hiddenSelections[] += {"Camo2"};
         hiddenSelectionsTextures[] = {
@@ -37,8 +37,8 @@
     };
 
     class CUP_V_CPC_communications_rngr;
-    class GVAR(communications): CUP_V_CPC_communications_rngr {
-        VEST_COMMON(communications);
+    class GVAR(communications_flecktarn): CUP_V_CPC_communications_rngr {
+        VEST_COMMON(communications_flecktarn);
         descriptionShort = "$STR_A3_SP_AL_III";
         hiddenSelections[] += {"Camo2"};
         hiddenSelectionsTextures[] = {
@@ -54,8 +54,8 @@
     };
 
     class CUP_V_CPC_communicationsbelt_rngr;
-    class GVAR(communications_belt): CUP_V_CPC_communicationsbelt_rngr {
-        VEST_COMMON(communications_belt);
+    class GVAR(communications_belt_flecktarn): CUP_V_CPC_communicationsbelt_rngr {
+        VEST_COMMON(communications_belt_flecktarn);
         descriptionShort = "$STR_A3_SP_AL_III";
         hiddenSelections[] += {"Camo2"};
         hiddenSelectionsTextures[] = {
@@ -72,8 +72,8 @@
     };
 
     class CUP_V_CPC_medical_rngr;
-    class GVAR(medical): CUP_V_CPC_medical_rngr {
-        VEST_COMMON(medical);
+    class GVAR(medical_flecktarn): CUP_V_CPC_medical_rngr {
+        VEST_COMMON(medical_flecktarn);
         descriptionShort = "$STR_A3_SP_AL_III";
         hiddenSelections[] += {"Camo2"};
         hiddenSelectionsTextures[] = {
@@ -88,8 +88,8 @@
     };
 
     class CUP_V_CPC_medicalbelt_rngr;
-    class GVAR(medical_belt): CUP_V_CPC_medicalbelt_rngr {
-        VEST_COMMON(medical_belt);
+    class GVAR(medical_belt_flecktarn): CUP_V_CPC_medicalbelt_rngr {
+        VEST_COMMON(medical_belt_flecktarn);
         descriptionShort = "$STR_A3_SP_AL_III";
         hiddenSelections[] += {"Camo2"};
         hiddenSelectionsTextures[] = {
@@ -105,8 +105,8 @@
     };
 
     class CUP_V_CPC_weapons_rngr;
-    class GVAR(weapons): CUP_V_CPC_weapons_rngr {
-        VEST_COMMON(weapons);
+    class GVAR(weapons_flecktarn): CUP_V_CPC_weapons_rngr {
+        VEST_COMMON(weapons_flecktarn);
         descriptionShort = "$STR_A3_SP_AL_III";
         hiddenSelections[] += {"Camo2"};
         hiddenSelectionsTextures[] = {
@@ -122,8 +122,8 @@
     };
 
     class CUP_V_CPC_weaponsbelt_rngr;
-    class GVAR(weapons_belt): CUP_V_CPC_weaponsbelt_rngr {
-        VEST_COMMON(weapons_belt);
+    class GVAR(weapons_belt_flecktarn): CUP_V_CPC_weaponsbelt_rngr {
+        VEST_COMMON(weapons_belt_flecktarn);
         descriptionShort = "$STR_A3_SP_AL_III";
         hiddenSelections[] += {"Camo2"};
         hiddenSelectionsTextures[] = {
@@ -140,8 +140,8 @@
     };
 
     class CUP_V_CPC_Fast_rngr;
-    class GVAR(fast): CUP_V_CPC_Fast_rngr {
-        VEST_COMMON(fast);
+    class GVAR(fast_flecktarn): CUP_V_CPC_Fast_rngr {
+        VEST_COMMON(fast_flecktarn);
         descriptionShort = "$STR_A3_SP_AL_III";
         hiddenSelections[] += {"Camo2"};
         hiddenSelectionsTextures[] = {
@@ -156,8 +156,8 @@
     };
 
     class CUP_V_CPC_Fastbelt_rngr;
-    class GVAR(fast_belt): CUP_V_CPC_Fastbelt_rngr {
-        VEST_COMMON(fast_belt);
+    class GVAR(fast_belt_flecktarn): CUP_V_CPC_Fastbelt_rngr {
+        VEST_COMMON(fast_belt_flecktarn);
         descriptionShort = "$STR_A3_SP_AL_III";
         hiddenSelections[] += {"Camo2"};
         hiddenSelectionsTextures[] = {
@@ -173,8 +173,8 @@
     };
 
     class CUP_V_CPC_light_rngr;
-    class GVAR(light): CUP_V_CPC_light_rngr {
-        VEST_COMMON(light);
+    class GVAR(light_flecktarn): CUP_V_CPC_light_rngr {
+        VEST_COMMON(light_flecktarn);
         descriptionShort = "$STR_A3_SP_AL_III";
         hiddenSelections[] += {"Camo2"};
         hiddenSelectionsTextures[] = {
@@ -184,8 +184,8 @@
     };
 
     class CUP_V_CPC_lightbelt_rngr;
-    class GVAR(light_belt): CUP_V_CPC_lightbelt_rngr {
-        VEST_COMMON(light_belt);
+    class GVAR(light_belt_flecktarn): CUP_V_CPC_lightbelt_rngr {
+        VEST_COMMON(light_belt_flecktarn);
         descriptionShort = "$STR_A3_SP_AL_III";
         hiddenSelections[] += {"Camo2"};
         hiddenSelectionsTextures[] = {

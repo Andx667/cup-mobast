@@ -1,11 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project name="cfv">
     <Package name="jpc">
-        <Key ID="STR_cfv_jpc_communications">
-            <English>JPC Flecktarn (Communications)</English>
-            <German>JPC Flecktarn (Funker)</German>
-        </Key>
-        <Key ID="STR_cfv_jpc_communications_belt">
+        <Key ID="STR_cfv_jpc_communications_belt_flecktarn">
             <English>JPC Flecktarn with Belt (Communications)</English>
             <German>JPC Flecktarn mit Koppel (Funker)</German>
         </Key>
@@ -17,6 +13,10 @@
             <English>JPC Tropentarn with Belt (Communications)</English>
             <German>JPC Tropentarn mit Koppel (Funker)</German>
         </Key>
+        <Key ID="STR_cfv_jpc_communications_flecktarn">
+            <English>JPC Flecktarn (Communications)</English>
+            <German>JPC Flecktarn (Funker)</German>
+        </Key>
         <Key ID="STR_cfv_jpc_communications_multitarn">
             <English>JPC Multitarn (Communications)</English>
             <German>JPC Multitarn (Funker)</German>
@@ -25,11 +25,7 @@
             <English>JPC Tropentarn (Communications)</English>
             <German>JPC Tropentarn (Funker)</German>
         </Key>
-        <Key ID="STR_cfv_jpc_fast">
-            <English>JPC Flecktarn (Fast)</English>
-            <German>JPC Flecktarn (Schnell)</German>
-        </Key>
-        <Key ID="STR_cfv_jpc_fast_belt">
+        <Key ID="STR_cfv_jpc_fast_belt_flecktarn">
             <English>JPC Flecktarn with Belt (Fast)</English>
             <German>JPC Flecktarn mit Koppel (Schnell)</German>
         </Key>
@@ -41,6 +37,10 @@
             <English>JPC Tropentarn with Belt (Fast)</English>
             <German>JPC Tropentarn mit Koppel (Schnell)</German>
         </Key>
+        <Key ID="STR_cfv_jpc_fast_flecktarn">
+            <English>JPC Flecktarn (Fast)</English>
+            <German>JPC Flecktarn (Schnell)</German>
+        </Key>
         <Key ID="STR_cfv_jpc_fast_multitarn">
             <English>JPC Multitarn (Fast)</English>
             <German>JPC Multitarn (Schnell)</German>
@@ -49,7 +49,7 @@
             <English>JPC Tropentarn (Fast)</English>
             <German>JPC Tropentarn (Schnell)</German>
         </Key>
-        <Key ID="STR_cfv_jpc_light_belt">
+        <Key ID="STR_cfv_jpc_light_belt_flecktarn">
             <English>JPC Flecktarn with Belt (Light)</English>
             <German>JPC Flecktarn mit Koppel (Leicht)</German>
         </Key>
@@ -61,11 +61,7 @@
             <English>JPC Tropentarn with Belt (Light)</English>
             <German>JPC Tropentarn mit Koppel (Leicht)</German>
         </Key>
-        <Key ID="STR_cfv_jpc_medical">
-            <English>JPC Flecktarn (Medical)</English>
-            <German>JPC Flecktarn (Sanitäter)</German>
-        </Key>
-        <Key ID="STR_cfv_jpc_medical_belt">
+        <Key ID="STR_cfv_jpc_medical_belt_flecktarn">
             <English>JPC Flecktarn with Belt (Medical)</English>
             <German>JPC Flecktarn mit Koppel (Sanitäter)</German>
         </Key>
@@ -77,6 +73,10 @@
             <English>JPC Tropentarn with Belt (Medical)</English>
             <German>JPC Tropentarn mit Koppel (Sanitäter)</German>
         </Key>
+        <Key ID="STR_cfv_jpc_medical_flecktarn">
+            <English>JPC Flecktarn (Medical)</English>
+            <German>JPC Flecktarn (Sanitäter)</German>
+        </Key>
         <Key ID="STR_cfv_jpc_medical_multitarn">
             <English>JPC Multitarn (Medical)</English>
             <German>JPC Multitarn (Sanitäter)</German>
@@ -85,11 +85,7 @@
             <English>JPC Tropentarn (Medical)</English>
             <German>JPC Tropentarn (Sanitäter)</German>
         </Key>
-        <Key ID="STR_cfv_jpc_tl">
-            <English>JPC Flecktarn (Team Lead)</English>
-            <German>JPC Flecktarn (Truppführer)</German>
-        </Key>
-        <Key ID="STR_cfv_jpc_tl_belt">
+        <Key ID="STR_cfv_jpc_tl_belt_flecktarn">
             <English>JPC Flecktarn with Belt (Team Lead)</English>
             <German>JPC Flecktarn mit Koppel (Truppführer)</German>
         </Key>
@@ -101,6 +97,10 @@
             <English>JPC Tropentarn with Belt (Team Lead)</English>
             <German>JPC Tropentarn mit Koppel (Truppführer)</German>
         </Key>
+        <Key ID="STR_cfv_jpc_tl_flecktarn">
+            <English>JPC Flecktarn (Team Lead)</English>
+            <German>JPC Flecktarn (Truppführer)</German>
+        </Key>
         <Key ID="STR_cfv_jpc_tl_multitarn">
             <English>JPC Multitarn (Team Lead)</English>
             <German>JPC Multitarn (Truppführer)</German>
@@ -109,11 +109,7 @@
             <English>JPC Tropentarn (Team Lead)</English>
             <German>JPC Tropentarn (Truppführer)</German>
         </Key>
-        <Key ID="STR_cfv_jpc_weapons">
-            <English>JPC Flecktarn (Weapons)</English>
-            <German>JPC Flecktarn (Waffen)</German>
-        </Key>
-        <Key ID="STR_cfv_jpc_weapons_belt">
+        <Key ID="STR_cfv_jpc_weapons_belt_flecktarn">
             <English>JPC Flecktarn with Belt (Weapons)</English>
             <German>JPC Flecktarn mit Koppel (Waffen)</German>
         </Key>
@@ -124,6 +120,10 @@
         <Key ID="STR_cfv_jpc_weapons_belt_tropentarn">
             <English>JPC Tropentarn with Belt (Weapons)</English>
             <German>JPC Tropentarn mit Koppel (Waffen)</German>
+        </Key>
+        <Key ID="STR_cfv_jpc_weapons_flecktarn">
+            <English>JPC Flecktarn (Weapons)</English>
+            <German>JPC Flecktarn (Waffen)</German>
         </Key>
         <Key ID="STR_cfv_jpc_weapons_multitarn">
             <English>JPC Multitarn (Weapons)</English>

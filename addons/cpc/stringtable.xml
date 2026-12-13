@@ -1,11 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project name="cfv">
     <Package name="cpc">
-        <Key ID="STR_cfv_cpc_communications">
-            <English>CPC Flecktarn (Communications)</English>
-            <German>CPC Flecktarn (Funker)</German>
-        </Key>
-        <Key ID="STR_cfv_cpc_communications_belt">
+        <Key ID="STR_cfv_cpc_communications_belt_flecktarn">
             <English>CPC Flecktarn with Belt (Communications)</English>
             <German>CPC Flecktarn mit Koppel (Funker)</German>
         </Key>
@@ -17,6 +13,10 @@
             <English>CPC Tropentarn with Belt (Communications)</English>
             <German>CPC Tropentarn mit Koppel (Funker)</German>
         </Key>
+        <Key ID="STR_cfv_cpc_communications_flecktarn">
+            <English>CPC Flecktarn (Communications)</English>
+            <German>CPC Flecktarn (Funker)</German>
+        </Key>
         <Key ID="STR_cfv_cpc_communications_multitarn">
             <English>CPC Multitarn (Communications)</English>
             <German>CPC Multitarn (Funker)</German>
@@ -25,11 +25,7 @@
             <English>CPC Tropentarn (Communications)</English>
             <German>CPC Tropentarn (Funker)</German>
         </Key>
-        <Key ID="STR_cfv_cpc_fast">
-            <English>CPC Flecktarn (Fast)</English>
-            <German>CPC Flecktarn (Schnell)</German>
-        </Key>
-        <Key ID="STR_cfv_cpc_fast_belt">
+        <Key ID="STR_cfv_cpc_fast_belt_flecktarn">
             <English>CPC Flecktarn with Belt (Fast)</English>
             <German>CPC Flecktarn mit Koppel (Schnell)</German>
         </Key>
@@ -41,6 +37,10 @@
             <English>CPC Tropentarn with Belt (Fast)</English>
             <German>CPC Tropentarn mit Koppel (Schnell)</German>
         </Key>
+        <Key ID="STR_cfv_cpc_fast_flecktarn">
+            <English>CPC Flecktarn (Fast)</English>
+            <German>CPC Flecktarn (Schnell)</German>
+        </Key>
         <Key ID="STR_cfv_cpc_fast_multitarn">
             <English>CPC Multitarn (Fast)</English>
             <German>CPC Multitarn (Schnell)</German>
@@ -49,11 +49,7 @@
             <English>CPC Tropentarn (Fast)</English>
             <German>CPC Tropentarn (Schnell)</German>
         </Key>
-        <Key ID="STR_cfv_cpc_light">
-            <English>CPC Flecktarn (Light)</English>
-            <German>CPC Flecktarn (Leicht)</German>
-        </Key>
-        <Key ID="STR_cfv_cpc_light_belt">
+        <Key ID="STR_cfv_cpc_light_belt_flecktarn">
             <English>CPC Flecktarn with Belt (Light)</English>
             <German>CPC Flecktarn mit Koppel (Leicht)</German>
         </Key>
@@ -65,6 +61,10 @@
             <English>CPC Tropentarn with Belt (Light)</English>
             <German>CPC Tropentarn mit Koppel (Leicht)</German>
         </Key>
+        <Key ID="STR_cfv_cpc_light_flecktarn">
+            <English>CPC Flecktarn (Light)</English>
+            <German>CPC Flecktarn (Leicht)</German>
+        </Key>
         <Key ID="STR_cfv_cpc_light_multitarn">
             <English>CPC Multitarn (Light)</English>
             <German>CPC Multitarn (Leicht)</German>
@@ -73,11 +73,7 @@
             <English>CPC Tropentarn (Light)</English>
             <German>CPC Tropentarn (Leicht)</German>
         </Key>
-        <Key ID="STR_cfv_cpc_medical">
-            <English>CPC Flecktarn (Medical)</English>
-            <German>CPC Flecktarn (Sanitäter)</German>
-        </Key>
-        <Key ID="STR_cfv_cpc_medical_belt">
+        <Key ID="STR_cfv_cpc_medical_belt_flecktarn">
             <English>CPC Flecktarn with Belt (Medical)</English>
             <German>CPC Flecktarn mit Koppel (Sanitäter)</German>
         </Key>
@@ -89,6 +85,10 @@
             <English>CPC Tropentarn with Belt (Medical)</English>
             <German>CPC Tropentarn mit Koppel (Sanitäter)</German>
         </Key>
+        <Key ID="STR_cfv_cpc_medical_flecktarn">
+            <English>CPC Flecktarn (Medical)</English>
+            <German>CPC Flecktarn (Sanitäter)</German>
+        </Key>
         <Key ID="STR_cfv_cpc_medical_multitarn">
             <English>CPC Multitarn (Medical)</English>
             <German>CPC Multitarn (Sanitäter)</German>
@@ -97,11 +97,7 @@
             <English>CPC Tropentarn (Medical)</English>
             <German>CPC Tropentarn (Sanitäter)</German>
         </Key>
-        <Key ID="STR_cfv_cpc_tl">
-            <English>CPC Flecktarn (Team Lead)</English>
-            <German>CPC Flecktarn (Truppführer)</German>
-        </Key>
-        <Key ID="STR_cfv_cpc_tl_belt">
+        <Key ID="STR_cfv_cpc_tl_belt_flecktarn">
             <English>CPC Flecktarn with Belt (Team Lead)</English>
             <German>CPC Flecktarn mit Koppel (Truppführer)</German>
         </Key>
@@ -113,6 +109,10 @@
             <English>CPC Tropentarn with Belt (Team Lead)</English>
             <German>CPC Tropentarn mit Koppel (Truppführer)</German>
         </Key>
+        <Key ID="STR_cfv_cpc_tl_flecktarn">
+            <English>CPC Flecktarn (Team Lead)</English>
+            <German>CPC Flecktarn (Truppführer)</German>
+        </Key>
         <Key ID="STR_cfv_cpc_tl_multitarn">
             <English>CPC Multitarn (Team Lead)</English>
             <German>CPC Multitarn (Truppführer)</German>
@@ -121,11 +121,7 @@
             <English>CPC Tropentarn (Team Lead)</English>
             <German>CPC Tropentarn (Truppführer)</German>
         </Key>
-        <Key ID="STR_cfv_cpc_weapons">
-            <English>CPC Flecktarn (Weapons)</English>
-            <German>CPC Flecktarn (Waffen)</German>
-        </Key>
-        <Key ID="STR_cfv_cpc_weapons_belt">
+        <Key ID="STR_cfv_cpc_weapons_belt_flecktarn">
             <English>CPC Flecktarn with Belt (Weapons)</English>
             <German>CPC Flecktarn mit Koppel (Waffen)</German>
         </Key>
@@ -136,6 +132,10 @@
         <Key ID="STR_cfv_cpc_weapons_belt_tropentarn">
             <English>CPC Tropentarn with Belt (Weapons)</English>
             <German>CPC Tropentarn mit Koppel (Waffen)</German>
+        </Key>
+        <Key ID="STR_cfv_cpc_weapons_flecktarn">
+            <English>CPC Flecktarn (Weapons)</English>
+            <German>CPC Flecktarn (Waffen)</German>
         </Key>
         <Key ID="STR_cfv_cpc_weapons_multitarn">
             <English>CPC Multitarn (Weapons)</English>

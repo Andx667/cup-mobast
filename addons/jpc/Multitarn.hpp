@@ -1,6 +1,6 @@
 // The same vests in Multitarn: our own textures (tools/make_jpc.py), gear in CUP's ranger green.
 // Included by CfgWeapons.hpp. Each inherits from its Flecktarn version, which sets the slots.
-    class GVAR(tl_multitarn): GVAR(tl) {
+    class GVAR(tl_multitarn): GVAR(tl_flecktarn) {
         VEST_COMMON(tl_multitarn);
         hiddenSelectionsTextures[] = {
             QPATHTOF(data\jpc_carrier_multitarn_co.paa),
@@ -14,7 +14,7 @@
         };
     };
 
-    class GVAR(tl_belt_multitarn): GVAR(tl_belt) {
+    class GVAR(tl_belt_multitarn): GVAR(tl_belt_flecktarn) {
         VEST_COMMON(tl_belt_multitarn);
         hiddenSelectionsTextures[] = {
             QPATHTOF(data\jpc_carrier_multitarn_co.paa),
@@ -27,7 +27,7 @@
         };
     };
 
-    class GVAR(communications_multitarn): GVAR(communications) {
+    class GVAR(communications_multitarn): GVAR(communications_flecktarn) {
         VEST_COMMON(communications_multitarn);
         hiddenSelectionsTextures[] = {
             QPATHTOF(data\jpc_carrier_multitarn_co.paa),
@@ -40,7 +40,7 @@
         };
     };
 
-    class GVAR(communications_belt_multitarn): GVAR(communications_belt) {
+    class GVAR(communications_belt_multitarn): GVAR(communications_belt_flecktarn) {
         VEST_COMMON(communications_belt_multitarn);
         hiddenSelectionsTextures[] = {
             QPATHTOF(data\jpc_carrier_multitarn_co.paa),
@@ -55,7 +55,7 @@
         };
     };
 
-    class GVAR(medical_multitarn): GVAR(medical) {
+    class GVAR(medical_multitarn): GVAR(medical_flecktarn) {
         VEST_COMMON(medical_multitarn);
         hiddenSelectionsTextures[] = {
             QPATHTOF(data\jpc_carrier_multitarn_co.paa),
@@ -67,7 +67,7 @@
         };
     };
 
-    class GVAR(medical_belt_multitarn): GVAR(medical_belt) {
+    class GVAR(medical_belt_multitarn): GVAR(medical_belt_flecktarn) {
         VEST_COMMON(medical_belt_multitarn);
         hiddenSelectionsTextures[] = {
             QPATHTOF(data\jpc_carrier_multitarn_co.paa),
@@ -79,7 +79,7 @@
         };
     };
 
-    class GVAR(weapons_multitarn): GVAR(weapons) {
+    class GVAR(weapons_multitarn): GVAR(weapons_flecktarn) {
         VEST_COMMON(weapons_multitarn);
         hiddenSelectionsTextures[] = {
             QPATHTOF(data\jpc_carrier_multitarn_co.paa),
@@ -93,7 +93,7 @@
         };
     };
 
-    class GVAR(weapons_belt_multitarn): GVAR(weapons_belt) {
+    class GVAR(weapons_belt_multitarn): GVAR(weapons_belt_flecktarn) {
         VEST_COMMON(weapons_belt_multitarn);
         hiddenSelectionsTextures[] = {
             QPATHTOF(data\jpc_carrier_multitarn_co.paa),
@@ -107,7 +107,7 @@
         };
     };
 
-    class GVAR(fast_multitarn): GVAR(fast) {
+    class GVAR(fast_multitarn): GVAR(fast_flecktarn) {
         VEST_COMMON(fast_multitarn);
         hiddenSelectionsTextures[] = {
             QPATHTOF(data\jpc_carrier_multitarn_co.paa),
@@ -118,7 +118,7 @@
         };
     };
 
-    class GVAR(fast_belt_multitarn): GVAR(fast_belt) {
+    class GVAR(fast_belt_multitarn): GVAR(fast_belt_flecktarn) {
         VEST_COMMON(fast_belt_multitarn);
         hiddenSelectionsTextures[] = {
             QPATHTOF(data\jpc_carrier_multitarn_co.paa),
@@ -132,7 +132,7 @@
         };
     };
 
-    class GVAR(light_belt_multitarn): GVAR(light_belt) {
+    class GVAR(light_belt_multitarn): GVAR(light_belt_flecktarn) {
         VEST_COMMON(light_belt_multitarn);
         hiddenSelectionsTextures[] = {
             QPATHTOF(data\jpc_carrier_multitarn_co.paa),
