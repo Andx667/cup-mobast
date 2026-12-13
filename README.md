@@ -10,13 +10,13 @@ __Requires__ [CUP Units](https://steamcommunity.com/sharedfiles/filedetails/?id=
 
 __Optional__: [Community Factions Project](https://steamcommunity.com/sharedfiles/filedetails/?id=1369691841) (CFP) with [CUP Vehicles](https://steamcommunity.com/sharedfiles/filedetails/?id=541888371). It adds three more vests and a hydration pack. Without it they are simply not there.
 
-__CUP MOBAST__ recreates the Bundeswehr's modular vest system MOBAST with CUP's CIRAS plate carriers. It has 9 vests and three backpacks, each in Flecktarn, Tropentarn and Multitarn. With CFP loaded there are three more vests and a hydration pack, so far only in Flecktarn. It is an unofficial add-on and not part of CUP.
+__CUP MOBAST__ recreates the Bundeswehr's modular vest system MOBAST with CUP's CIRAS plate carriers. It has 9 vests and three backpacks, each in Flecktarn, Tropentarn and Multitarn. With CFP loaded there are three more vests and a hydration pack, in the same camouflages. It is an unofficial add-on and not part of CUP.
 
 ## Features
 
 - **MOBAST**: 9 vests on CUP's two CIRAS models, in the Bundeswehr's colours: carrier in plain Steingrau-Oliv (RAL 7013), pouches in camouflage, with a subdued German flag on the chest. Team leader, grenadier, vehicle crew and six variants with different pouches
 - **Backpacks**: CUP's small Scout Pack and its Kombat Pack, with and without radio, in all three camouflages
-- **With CFP**: Machine Gunner, Breacher and Rifleman on its LBT6094 carrier, and its Camelbak as Hydration Pack, in Flecktarn
+- **With CFP**: Machine Gunner, Breacher and Rifleman on its LBT6094 carrier, and its Camelbak as Hydration Pack, in all three camouflages
 - All camouflage is matched to BWMod's uniforms
 - Every vest has armour level III. The more pouches a vest has, the more it carries and weighs
 - English and German names, an inventory picture for every vest and backpack
@@ -36,9 +36,9 @@ Classnames are `cmb_<carrier>_<role>_<camouflage>`, for example `cmb_cirasclassi
 | --- | --- |
 | `cmb_ciras_` (MOBAST) | `full` (Variant 1), `patrol` (Variant 2, no front pouch), `light` (Variant 3, no front and back pouches), `light_noptt` (Variant 4, also no push-to-talk units) |
 | `cmb_cirasclassic_` (MOBAST) | `tl`, `grenadier`, `crew`, `patrol` (Variant 5), `empty` (Variant 6) |
-| `cmb_lbt6094_` (MOBAST, needs CFP) | `machinegunner`, `breacher`, `rifleman`. Only `flecktarn` |
+| `cmb_lbt6094_` (MOBAST, needs CFP) | `machinegunner`, `breacher`, `rifleman` |
 
-Backpacks are `cmb_backpack_<type>_<camouflage>`, with the types `scout`, `kombat` and `kombat_radio`. The hydration pack, which needs CFP, is `cmb_hydration_pack_flecktarn`.
+Backpacks are `cmb_backpack_<type>_<camouflage>`, with the types `scout`, `kombat` and `kombat_radio`. The hydration pack, which needs CFP, is `cmb_hydration_pack_<camouflage>`.
 
 ## Contributing
 

@@ -1,4 +1,5 @@
-// LBT6094 vests of the Community Factions Project with our own textures: Steingrau-Oliv carrier, everything attached to it in Flecktarn.
+// LBT6094 vests of the Community Factions Project with our own textures: Steingrau-Oliv carrier, everything attached to it in Flecktarn (tools/make_cfp.py).
+// Included by CfgWeapons.hpp, before the other camouflages: they inherit from these vests.
     class Vest_Camo_Base;
     class CFP_LBT6094_MG_OGA_OD: Vest_Camo_Base {
         class ItemInfo;

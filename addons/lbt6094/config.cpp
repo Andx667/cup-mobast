@@ -12,7 +12,13 @@ class CfgPatches {
         weapons[] = {
             QGVAR(machinegunner_flecktarn),
             QGVAR(breacher_flecktarn),
-            QGVAR(rifleman_flecktarn)
+            QGVAR(rifleman_flecktarn),
+            QGVAR(machinegunner_tropentarn),
+            QGVAR(breacher_tropentarn),
+            QGVAR(rifleman_tropentarn),
+            QGVAR(machinegunner_multitarn),
+            QGVAR(breacher_multitarn),
+            QGVAR(rifleman_multitarn)
         };
         VERSION_CONFIG;
     };

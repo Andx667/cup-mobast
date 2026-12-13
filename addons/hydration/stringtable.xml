@@ -5,5 +5,13 @@
             <English>Hydration Pack Flecktarn</English>
             <German>Trinkrucksack Flecktarn</German>
         </Key>
+        <Key ID="STR_cmb_hydration_pack_multitarn">
+            <English>Hydration Pack Multitarn</English>
+            <German>Trinkrucksack Multitarn</German>
+        </Key>
+        <Key ID="STR_cmb_hydration_pack_tropentarn">
+            <English>Hydration Pack Tropentarn</English>
+            <German>Trinkrucksack Tropentarn</German>
+        </Key>
     </Package>
 </Project>

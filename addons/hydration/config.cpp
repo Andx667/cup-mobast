@@ -9,7 +9,9 @@ class CfgPatches {
         requiredAddons[] = {"cmb_main", "cfp_backpacks"};
         skipWhenMissingDependencies = 1; // Community Factions Project is optional
         units[] = {
-            QGVAR(pack_flecktarn)
+            QGVAR(pack_flecktarn),
+            QGVAR(pack_tropentarn),
+            QGVAR(pack_multitarn)
         };
         weapons[] = {};
         VERSION_CONFIG;

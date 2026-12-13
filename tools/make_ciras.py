@@ -138,12 +138,13 @@ def paint(cloth, part, light=1):
     if "flag" in part: img = flag(img, part["flag"], part.get("turned", False), light)
     return img.astype(np.float32)
 
-olive = np.full((SIZE, SIZE, 3), OLIVE, np.float32)
-for name, camo in camos():
-    saturation, brightness = COLOUR[name]
-    printed = wobble(pattern(camo, SCALE)); grey = printed.mean(2, keepdims=True)
-    printed = (grey + (printed - grey) * saturation) * brightness
-    save(np.concatenate((paint(olive, CARRIER), paint(printed, GEAR)), 1), f"ciras/data/ciras_{name}_co")
-    save(paint(printed * CLASSIC, CLASSIC_POUCHES, CLASSIC), f"cirasclassic/data/cirasclassic_pouches_{name}_co")
-    save(paint(printed * CLASSIC, CLASSIC_GEAR, CLASSIC), f"cirasclassic/data/cirasclassic_accessories_{name}_co")
-save(paint(olive * CLASSIC, CLASSIC_CARRIER, CLASSIC), "cirasclassic/data/cirasclassic_carrier_co")
+if __name__ == "__main__":    # make_cfp.py imports the functions above
+    olive = np.full((SIZE, SIZE, 3), OLIVE, np.float32)
+    for name, camo in camos():
+        saturation, brightness = COLOUR[name]
+        printed = wobble(pattern(camo, SCALE)); grey = printed.mean(2, keepdims=True)
+        printed = (grey + (printed - grey) * saturation) * brightness
+        save(np.concatenate((paint(olive, CARRIER), paint(printed, GEAR)), 1), f"ciras/data/ciras_{name}_co")
+        save(paint(printed * CLASSIC, CLASSIC_POUCHES, CLASSIC), f"cirasclassic/data/cirasclassic_pouches_{name}_co")
+        save(paint(printed * CLASSIC, CLASSIC_GEAR, CLASSIC), f"cirasclassic/data/cirasclassic_accessories_{name}_co")
+    save(paint(olive * CLASSIC, CLASSIC_CARRIER, CLASSIC), "cirasclassic/data/cirasclassic_carrier_co")
