@@ -31,7 +31,7 @@ private _cam = "camera" camCreate _spot;
 _cam cameraEffect ["internal", "back"];
 _cam camSetFov 0.3;
 _cam camCommit 0;
-setApertureNew [110, 110, 110, 1];
+setApertureNew [138, 138, 138, 1];
 
 {
     _x params ["_name", "_vests"];
