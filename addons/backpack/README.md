@@ -1,5 +1,9 @@
 # cfv_backpack
 
-CUP's Czech Scout Pack (`CUP_B_ACRScout_m95`) in three camouflages, one file each (`Flecktarn.hpp`, `Tropentarn.hpp`, `Multitarn.hpp`): a small, flat pack that sits on a plate carrier. The textures are our own, made by `tools/make_backpack.py`. Weight and capacity stay CUP's.
+Backpacks from CUP Weapons in three camouflages, one file each (`Flecktarn.hpp`, `Tropentarn.hpp`, `Multitarn.hpp`). The textures are our own, made by `tools/make_backpack.py`. Weight and capacity stay CUP's.
 
-The model has hardly any relief, so zips and webbing are only painted on. It also mirrors the texture, so text or a flag would have to be painted the wrong way round.
+| Backpack | CUP backpack | Notes |
+| --- | --- | --- |
+| `scout` | `CUP_B_ACRScout_m95` | Small and flat, sits on a plate carrier. The model has hardly any relief, so zips and webbing are painted on. It mirrors the texture, so text or a flag would have to be painted the wrong way round |
+| `kombat` | `CUP_B_Kombat_Olive` | Large pack. The texture is twice as wide as high, like CUP's |
+| `kombat_radio` | `CUP_B_Kombat_Radio_Olive` | The same with an antenna, and the same texture. The radio is only for looks, as in CUP |

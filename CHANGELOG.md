@@ -11,5 +11,5 @@ All notable changes to this project are documented in this file. The format is b
 * CPC - Add 12 Flecktarn vests by Andx
 * CIRAS - Add 4 vests with a Steingrau-Oliv carrier, Flecktarn pouches and a subdued German flag by Andx
 * CIRAS Classic - Add 5 vests on CUP's older CIRAS, in the same colours by Andx
-* Backpack - Add CUP's Scout Pack in Flecktarn, Tropentarn and Multitarn by Andx
+* Backpack - Add CUP's Scout Pack and Kombat Pack, with and without radio, in Flecktarn, Tropentarn and Multitarn by Andx
 * CPC, CIRAS, CIRAS Classic - Add every vest in Tropentarn and Multitarn, matched to BWMod's uniforms by Andx
