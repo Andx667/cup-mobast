@@ -13,7 +13,7 @@ Arma 3 mod that adds Flecktarn, Tropentarn and Multitarn versions of plate carri
 1. Smallest change that solves the problem; match the surrounding files.
 2. Inherit from CUP's vest and override only names, picture and textures. Armour, weight and capacity stay CUP's.
 3. User-facing text only via `stringtable.xml`, English and German.
-4. Every vest goes into `weapons[]` of its addon's `CfgPatches`.
+4. Every vest goes into `weapons[]` of its addon's `CfgPatches`, every backpack into `units[]`.
 
 ## Git workflow
 

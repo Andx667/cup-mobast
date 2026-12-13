@@ -6,18 +6,19 @@
 
 __Requires__ [CUP Units](https://steamcommunity.com/sharedfiles/filedetails/?id=497661914), which itself needs [CUP Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=497660133) and [CBA_A3](https://steamcommunity.com/sharedfiles/filedetails/?id=450814997).
 
-__CUP Flecktarn Vests__ (CFV) adds CUP's JPC, CPC and Osprey Mk4 plate carriers in the Bundeswehr's Flecktarn, Tropentarn and Multitarn: 32 vests in three camouflages, for every role from rifleman to medic. It is an unofficial add-on and not part of CUP.
+__CUP Flecktarn Vests__ (CFV) adds CUP's CPC and CIRAS plate carriers in the Bundeswehr's Flecktarn, Tropentarn and Multitarn: 21 vests in three camouflages, for every role from rifleman to medic, and a small backpack to match. It is an unofficial add-on and not part of CUP.
 
 ## Features
 
-- **JPC**: 11 vests. Flecktarn is CUP's own, which CUP only ships on a light version; Tropentarn and Multitarn are new
 - **CPC**: 12 vests with a new camouflage carrier
-- **Osprey Mk4**: 9 vests with new camouflage carrier and pouches, as a stand-in for the Bundeswehr's MOBAST, with a subdued German flag on the chest
+- **CIRAS**: 4 vests as the Bundeswehr wears it: carrier in plain Steingrau-Oliv (RAL 7013), pouches in camouflage, with a subdued German flag on the chest
+- **CIRAS Classic**: 5 vests on CUP's older CIRAS, in the same colours: team leader, patrol, grenadier, vehicle crew and empty
+- **Scout Pack**: CUP's small Czech backpack in all three camouflages
 - Every vest in Flecktarn, Tropentarn and Multitarn, matched to BWMod's uniforms
 - Same protection, weight and capacity as CUP's originals
 - English and German names, an inventory picture for every vest
 
-![JPC, CPC and Osprey Mk4 in Flecktarn](./img/gallery_1_overview.jpg)
+![CPC and CIRAS in Flecktarn](./img/gallery_1_overview.jpg)
 ![Tropentarn](./img/gallery_5_tropentarn.jpg)
 ![Multitarn](./img/gallery_6_multitarn.jpg)
 
@@ -25,13 +26,15 @@ __CUP Flecktarn Vests__ (CFV) adds CUP's JPC, CPC and Osprey Mk4 plate carriers 
 
 ## Vests
 
-Classnames are `cfv_<carrier>_<role>_<camouflage>`, for example `cfv_jpc_tl_belt_flecktarn`. The camouflage is `flecktarn`, `tropentarn` or `multitarn`.
+Classnames are `cfv_<carrier>_<role>_<camouflage>`, for example `cfv_cpc_tl_belt_flecktarn`. The camouflage is `flecktarn`, `tropentarn` or `multitarn`.
 
 | Carrier | Roles |
 | --- | --- |
-| `cfv_jpc_` | `tl`, `communications`, `medical`, `weapons`, `fast`, each also with `_belt`; `light_belt` |
 | `cfv_cpc_` | `tl`, `communications`, `medical`, `weapons`, `fast`, `light`, each also with `_belt` |
-| `cfv_mk4_` | `rifleman`, `grenadier`, `automaticrifleman`, `scout`, `medic`, `engineer`, `officer`, `crewman`, `empty` |
+| `cfv_ciras_` | `full`, `patrol` (no front pouch), `light` (no front and back pouches), `light_noptt` (also no push-to-talk units) |
+| `cfv_cirasclassic_` | `tl`, `patrol`, `grenadier`, `crew`, `empty` |
+
+The backpack is `cfv_backpack_scout_<camouflage>`.
 
 ## Contributing
 
@@ -39,8 +42,8 @@ For new contributors, see the [Contributing Setup & Guidelines](./.github/CONTRI
 
 ## Credits
 
-- Vest models, the JPC's Flecktarn and the gear textures: [Community Upgrade Project](https://www.cup-arma3.org/). They stay in CUP Units; this mod only refers to them.
-- All other camouflage: original work, made without CUP or BWMod textures
+- Vest models and the CPC's gear textures: [Community Upgrade Project](https://www.cup-arma3.org/). They stay in CUP Units; this mod only refers to them.
+- All camouflage and the flag: original work, made without CUP or BWMod textures
 
 ## License
 

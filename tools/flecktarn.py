@@ -101,7 +101,8 @@ def save(img, name, hole=None):
     """Adds a faint weave and fading, then writes addons/<name>.paa. hole: polygon to leave fully transparent.
     With the variable PREVIEW set to a folder, also saves a PNG there."""
     weave = np.where((xx // 2 + yy // 2) % 2, 1.025, 0.975)
-    img = img.copy(); img *= (weave * (1 + 0.02 * noise(1.2) + 0.025 * noise(600)))[..., None]
+    grain = weave * (1 + 0.02 * noise(1.2) + 0.025 * noise(600))
+    img = img * np.tile(grain, (1, img.shape[1] // SIZE))[..., None]    # img may be several sheets side by side
     out = Image.fromarray(img.clip(0, 255).astype(np.uint8)); dst = os.path.join(ADDONS, *name.split("/")) + ".paa"
     if hole:
         alpha = Image.new("L", out.size, 255); ImageDraw.Draw(alpha).polygon(hole, fill=0); out.putalpha(alpha)
