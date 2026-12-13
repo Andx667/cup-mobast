@@ -4,9 +4,9 @@ class CfgPatches {
     class ADDON {
         name = COMPONENT_NAME;
         author = AUTHOR;
-        url = "https://github.com/Andx667/cup-flecktarn-vests";
+        url = "https://github.com/Andx667/cup-mobast";
         requiredVersion = REQUIRED_VERSION;
-        requiredAddons[] = {"cfv_main", "CUP_Weapons_Backpacks"};
+        requiredAddons[] = {"cmb_main", "CUP_Weapons_Backpacks"};
         units[] = {
             QGVAR(scout_flecktarn),
             QGVAR(kombat_flecktarn),

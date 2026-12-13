@@ -1,4 +1,4 @@
-# cfv_backpack
+# cmb_backpack
 
 Backpacks from CUP Weapons in three camouflages, one file each (`Flecktarn.hpp`, `Tropentarn.hpp`, `Multitarn.hpp`). The textures are our own, made by `tools/make_backpack.py`. Weight and capacity stay CUP's.
 

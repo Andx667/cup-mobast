@@ -25,8 +25,8 @@ def fit(im, size, margin):
     im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS).convert("RGBA")
     out = Image.new("RGBA", (size, size)); out.paste(im, ((size - im.width) // 2, (size - im.height) // 2)); return out
 
-out = Path(sys.argv[1]); shots = next(out.rglob("cfv_*_black.png")).parent
-names = sorted({p.name.rsplit("_", 2)[0] for p in shots.glob("cfv_*_black.png")})
+out = Path(sys.argv[1]); shots = next(out.rglob("cmb_*_black.png")).parent
+names = sorted({p.name.rsplit("_", 2)[0] for p in shots.glob("cmb_*_black.png")})
 for view in ("front", "back"):
     sheet = Image.new("RGB", (8 * 300, -(-len(names) // 8) * 330), (120, 122, 126)); d = ImageDraw.Draw(sheet)
     for i, name in enumerate(names):

@@ -9,3 +9,11 @@
     dlc = QUOTE(PREFIX); \
     displayName = CSTRING(role); \
     picture = QPATHTOF(data\ui\DOUBLES(role,ca).paa)
+
+// Weight and capacity of the MOBAST vests, both CIRAS models. Goes into ItemInfo.
+// Counted from the pouches on the model. Capacity: 40 for the empty carrier, 20 per full-size pouch (magazine, utility, medical,
+// drink bladder, row of 40 mm grenades), 10 per small one (hand grenade, radio, pistol magazines, holster, chest pouch).
+// Weight: 70 for the empty carrier, plus a fifth of the capacity the pouches add.
+#define MOBAST_LOAD(weight,capacity) \
+    mass = weight; \
+    containerClass = QUOTE(Supply##capacity)

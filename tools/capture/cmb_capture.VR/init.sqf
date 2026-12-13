@@ -10,8 +10,8 @@ player allowDamage false;
 player enableSimulation false;
 
 private _origin = [4000, 4000, 100];
-private _vests = "configName _x select [0, 4] == 'cfv_' && { getNumber (_x >> 'scope') == 2 }" configClasses (configFile >> "CfgWeapons");
-diag_log text format ["CFV_COUNT %1", count _vests];
+private _vests = "configName _x select [0, 4] == 'cmb_' && { getNumber (_x >> 'scope') == 2 }" configClasses (configFile >> "CfgWeapons");
+diag_log text format ["CMB_COUNT %1", count _vests];
 
 // Background wall: tiles instead of one scaled object, so the camera never sees its edge
 private _wall = [];
@@ -36,7 +36,7 @@ setApertureNew [40, 40, 40, 1];
     private _textures = getArray (_x >> "hiddenSelectionsTextures");
     private _missing = _textures select { _x != "" && { !fileExists _x } };
     private _icon = getText (_x >> "picture");
-    diag_log text format ["CFV_VEST %1|%2|%3|slots %4 textures %5|missing %6|icon %7", _name, getText (_x >> "displayName"),
+    diag_log text format ["CMB_VEST %1|%2|%3|slots %4 textures %5|missing %6|icon %7", _name, getText (_x >> "displayName"),
         getText (_x >> "descriptionShort"), count _slots, count _textures, _missing, fileExists _icon];
 
     // A ground holder shows a vest with its config textures and without a body. It lies on its back, so stand it up.
@@ -64,6 +64,6 @@ setApertureNew [40, 40, 40, 1];
     deleteVehicle _holder;
 } forEach _vests;
 
-diag_log text "CFV_DONE";
+diag_log text "CMB_DONE";
 uiSleep 2;
 endMission "END1";

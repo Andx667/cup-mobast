@@ -32,7 +32,7 @@ jobs:
         uses: svenstaro/upload-release-action@v2
         with:
           repo_token: ${{ secrets.GITHUB_TOKEN }}
-          file: releases/cfv-latest.zip
-          asset_name: cfv-${{ github.ref_name }}.zip
+          file: releases/cmb-latest.zip
+          asset_name: cmb-${{ github.ref_name }}.zip
           tag: ${{ github.ref }}
           overwrite: true

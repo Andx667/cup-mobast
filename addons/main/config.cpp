@@ -4,7 +4,7 @@ class CfgPatches {
     class ADDON {
         name = COMPONENT_NAME;
         author = AUTHOR;
-        url = "https://github.com/Andx667/cup-flecktarn-vests";
+        url = "https://github.com/Andx667/cup-mobast";
         requiredVersion = REQUIRED_VERSION;
         requiredAddons[] = {"CUP_Creatures_People_Core"};
         units[] = {};
@@ -16,17 +16,17 @@ class CfgPatches {
 // The vests' dlc entry points here, so the arsenal shows this mod's icon instead of CUP's
 class CfgMods {
     class PREFIX {
-        dir = "@cfv";
+        dir = "@cmb";
         name = QUOTE(MOD_NAME);
         author = AUTHOR;
-        picture = "\z\cfv\addons\main\data\icon_ca.paa";
-        logo = "\z\cfv\addons\main\data\icon_ca.paa";
-        logoOver = "\z\cfv\addons\main\data\icon_ca.paa";
-        logoSmall = "\z\cfv\addons\main\data\icon_ca.paa";
+        picture = "\z\cmb\addons\main\data\icon_ca.paa";
+        logo = "\z\cmb\addons\main\data\icon_ca.paa";
+        logoOver = "\z\cmb\addons\main\data\icon_ca.paa";
+        logoSmall = "\z\cmb\addons\main\data\icon_ca.paa";
         hidePicture = 1;
         hideName = 1;
         actionName = "GitHub";
-        action = "https://github.com/Andx667/cup-flecktarn-vests";
-        description = "CUP's CPC and CIRAS plate carriers in Flecktarn, Tropentarn and Multitarn.";
+        action = "https://github.com/Andx667/cup-mobast";
+        description = "The Bundeswehr's MOBAST vest system, recreated with CUP's CIRAS, and a fictional CPC, in Flecktarn, Tropentarn and Multitarn.";
     };
 };
