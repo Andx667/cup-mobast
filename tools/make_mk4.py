@@ -8,6 +8,7 @@ from flecktarn import SIZE, pattern, save, webbing, wobble
 VIEW = 1932    # all positions below are in pixels of a 1932 px wide view of the texture
 SCALE = 0.80    # the Mk4 shows its texture about 2.5x larger than the JPC; 4096 px makes up for 2x of that
 HARDWARE, WEBBING, VELCRO = (33, 34, 29), (40, 42, 34), (37, 40, 31)
+FLAG = (21, 21, 20), (58, 39, 33), (84, 76, 53)    # black, red, gold: far duller than the goal, as Arma makes them much more vivid
 
 def box(x1, y1, x2, y2): return ((x1, y1), (x2, y1), (x2, y2), (x1, y2))
 def row(x1, y1, x2, y2, *stitches): return box(x1, y1, x2, y2), stitches
@@ -75,6 +76,8 @@ GEAR = dict(
     velcro=[box(652, 1215, 850, 1302), box(708, 1312, 794, 1402), box(932, 1710, 1106, 1872)],
     # the Union Jack patch: its outline is in CUP's normal map, so paint cannot hide it; cut the patch out instead
     hole=box(394, 1264, 547, 1365),
+    # the German flag goes on the Velcro panel right behind it, 5:3 and about as wide as the Union Jack was
+    flag=(944, 1731, 1046, 1792),
     rows=[
         *(row(60, y, 440, y + 33, *SHEET) for y in (157, 214, 267, 321, 372, 425)),
         *(row(858, y, 1320 - k * 4, y + 41, *FLAP1) for k, y in enumerate((504, 579, 651, 725))),
@@ -93,6 +96,15 @@ def mask(shapes, blur):
 
 def scaled(points): return [(x * SIZE / VIEW, y * SIZE / VIEW) for x, y in points]
 
+def flag(img, corners):
+    """Sews a flag patch onto the cloth: three stripes inside a narrow stitched rim, with a soft shadow around it."""
+    x1, y1, x2, y2 = corners; rim = 2; stripe = (y2 - y1 - 2 * rim) / 3
+    img = img * (1 - 0.5 * mask([box(x1, y1 + 1, x2, y2 + 1)], 5))
+    for shape, colour in ((box(x1, y1, x2, y2), FLAG[0]), *((box(x1 + rim, y1 + rim + i * stripe, x2 - rim, y1 + rim + (i + 1) * stripe), c) for i, c in enumerate(FLAG))):
+        m = mask([shape], 1)
+        img = img * (1 - m) + np.array(colour, np.float32) * m
+    return img
+
 fuzz = np.random.default_rng(7).normal(1, 0.09, (SIZE, SIZE, 1)).astype(np.float32)
 for name, part in (("mk4_carrier", EQUIP), ("mk4_pouches", GEAR)):
     img = wobble(pattern(SCALE))
@@ -100,5 +112,6 @@ for name, part in (("mk4_carrier", EQUIP), ("mk4_pouches", GEAR)):
         m = 1 - mask(part["camo"], 1) if shapes is None else mask(shapes, 1)
         img = img * (1 - m) + np.array(colour, np.float32) * texture * m
     img = webbing(img, [(scaled(q), [s * SIZE / VIEW for s in st]) for q, st in part["rows"]], WEBBING)
+    if "flag" in part: img = flag(img, part["flag"])
     save(img.astype(np.float32), f"mk4/data/{name}_flecktarn_co", os.path.join(sys.argv[1], name + ".png") if sys.argv[1:] else None,
          hole=scaled(part["hole"]) if "hole" in part else None)

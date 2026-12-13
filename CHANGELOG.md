@@ -8,4 +8,4 @@ All notable changes to this project are documented in this file. The format is b
 
 * JPC - Add 11 Flecktarn vests by Andx
 * CPC - Add 12 Flecktarn vests by Andx
-* Osprey Mk4 - Add 9 Flecktarn vests by Andx
+* Osprey Mk4 - Add 9 Flecktarn vests with a subdued German flag by Andx
