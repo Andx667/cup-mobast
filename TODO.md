@@ -1,0 +1,14 @@
+# TODO
+
+## Before release
+
+- [ ] **Permission:** written OK from CUP for the JPC, CPC and Osprey Mk4, for the pictures of their models, and for "CUP" in the mod's name. Note who said yes and when. Until then: no Workshop upload and no public GitHub repo
+- [ ] **GitHub:** create `Andx667/cup-flecktarn-vests` (private until the OK), push, add the repo secret `DISCORD_WEBHOOK_URL`
+- [ ] **Workshop item:** create it, put its ID into `meta.cpp` (now 0) and the links into `README.md`
+- [ ] **Version:** set 1.0.0 in `addons/main/script_version.hpp` and `CHANGELOG.md`, then release as in `.github/CONTRIBUTING.md`
+
+## Still to check in game
+
+- [ ] Vests in the arsenal and inventory: names, pictures, mod icon
+- [ ] Moving soldiers (prone, running, in vehicles) and view from a distance
+- [ ] Dedicated server with signature check

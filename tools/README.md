@@ -1,0 +1,21 @@
+# Tools
+
+Python 3.12 with `numpy` and `pillow`, and Arma 3 Tools for `ImageToPAA` (set `A3_TOOLS` if they aren't in the default folder of `flecktarn.py`).
+
+| Script | What it does |
+| --- | --- |
+| `make_cpc.py` | CPC carrier texture |
+| `make_mk4.py` | Osprey Mk4 carrier and pouches, about 6 minutes |
+| `flecktarn.py` | The pattern and the painting functions both use |
+| `make_grids.py OUT_DIR` | Numbered test grids for reading a new model's UV layout in game |
+| `capture/capture.py OUT_DIR` | Starts Arma 3 with the dev build and photographs every vest, front and back |
+| `capture/build_icons.py OUT_DIR` | Turns those photos into the inventory pictures and an overview sheet |
+| `capture/capture.py OUT_DIR tools/capture/cfv_gallery.Stratis` | The outdoor pictures for `img/gallery_*.jpg` (needs BWMod) |
+| `show_vests.sqf` | For the debug console: all vests of one carrier on soldiers |
+| `config_style_checker.py`, `stringtable_validator.py` | The CI checks |
+
+## After changing a texture
+
+1. `python tools/make_cpc.py` or `python tools/make_mk4.py`
+2. `hemtt dev`
+3. `python tools/capture/capture.py OUT_DIR`, then `python tools/capture/build_icons.py OUT_DIR`, and look at `OUT_DIR/overview_front.png` and `overview_back.png`

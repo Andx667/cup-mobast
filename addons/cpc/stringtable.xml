@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="cfv">
+    <Package name="cpc">
+        <Key ID="STR_cfv_cpc_communications">
+            <English>CPC Flecktarn (Communications)</English>
+            <German>CPC Flecktarn (Funker)</German>
+        </Key>
+        <Key ID="STR_cfv_cpc_communications_belt">
+            <English>CPC Flecktarn with Belt (Communications)</English>
+            <German>CPC Flecktarn mit Koppel (Funker)</German>
+        </Key>
+        <Key ID="STR_cfv_cpc_fast">
+            <English>CPC Flecktarn (Fast)</English>
+            <German>CPC Flecktarn (Schnell)</German>
+        </Key>
+        <Key ID="STR_cfv_cpc_fast_belt">
+            <English>CPC Flecktarn with Belt (Fast)</English>
+            <German>CPC Flecktarn mit Koppel (Schnell)</German>
+        </Key>
+        <Key ID="STR_cfv_cpc_light">
+            <English>CPC Flecktarn (Light)</English>
+            <German>CPC Flecktarn (Leicht)</German>
+        </Key>
+        <Key ID="STR_cfv_cpc_light_belt">
+            <English>CPC Flecktarn with Belt (Light)</English>
+            <German>CPC Flecktarn mit Koppel (Leicht)</German>
+        </Key>
+        <Key ID="STR_cfv_cpc_medical">
+            <English>CPC Flecktarn (Medical)</English>
+            <German>CPC Flecktarn (Sanitäter)</German>
+        </Key>
+        <Key ID="STR_cfv_cpc_medical_belt">
+            <English>CPC Flecktarn with Belt (Medical)</English>
+            <German>CPC Flecktarn mit Koppel (Sanitäter)</German>
+        </Key>
+        <Key ID="STR_cfv_cpc_tl">
+            <English>CPC Flecktarn (Team Lead)</English>
+            <German>CPC Flecktarn (Truppführer)</German>
+        </Key>
+        <Key ID="STR_cfv_cpc_tl_belt">
+            <English>CPC Flecktarn with Belt (Team Lead)</English>
+            <German>CPC Flecktarn mit Koppel (Truppführer)</German>
+        </Key>
+        <Key ID="STR_cfv_cpc_weapons">
+            <English>CPC Flecktarn (Weapons)</English>
+            <German>CPC Flecktarn (Waffen)</German>
+        </Key>
+        <Key ID="STR_cfv_cpc_weapons_belt">
+            <English>CPC Flecktarn with Belt (Weapons)</English>
+            <German>CPC Flecktarn mit Koppel (Waffen)</German>
+        </Key>
+    </Package>
+</Project>

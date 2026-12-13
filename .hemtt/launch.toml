@@ -1,0 +1,8 @@
+[default]
+workshop = [
+    "450814997",  # CBA_A3
+    "463939057",  # ACE
+    "1200127537", # BWMod (Flecktarn uniform for tools/show_vests.sqf)
+    "497660133",  # CUP Weapons (needed by CUP Units)
+    "497661914",  # CUP Units (the vests)
+]

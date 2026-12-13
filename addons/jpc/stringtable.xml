@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="cfv">
+    <Package name="jpc">
+        <Key ID="STR_cfv_jpc_communications">
+            <English>JPC Flecktarn (Communications)</English>
+            <German>JPC Flecktarn (Funker)</German>
+        </Key>
+        <Key ID="STR_cfv_jpc_communications_belt">
+            <English>JPC Flecktarn with Belt (Communications)</English>
+            <German>JPC Flecktarn mit Koppel (Funker)</German>
+        </Key>
+        <Key ID="STR_cfv_jpc_fast">
+            <English>JPC Flecktarn (Fast)</English>
+            <German>JPC Flecktarn (Schnell)</German>
+        </Key>
+        <Key ID="STR_cfv_jpc_fast_belt">
+            <English>JPC Flecktarn with Belt (Fast)</English>
+            <German>JPC Flecktarn mit Koppel (Schnell)</German>
+        </Key>
+        <Key ID="STR_cfv_jpc_light_belt">
+            <English>JPC Flecktarn with Belt (Light)</English>
+            <German>JPC Flecktarn mit Koppel (Leicht)</German>
+        </Key>
+        <Key ID="STR_cfv_jpc_medical">
+            <English>JPC Flecktarn (Medical)</English>
+            <German>JPC Flecktarn (Sanitäter)</German>
+        </Key>
+        <Key ID="STR_cfv_jpc_medical_belt">
+            <English>JPC Flecktarn with Belt (Medical)</English>
+            <German>JPC Flecktarn mit Koppel (Sanitäter)</German>
+        </Key>
+        <Key ID="STR_cfv_jpc_tl">
+            <English>JPC Flecktarn (Team Lead)</English>
+            <German>JPC Flecktarn (Truppführer)</German>
+        </Key>
+        <Key ID="STR_cfv_jpc_tl_belt">
+            <English>JPC Flecktarn with Belt (Team Lead)</English>
+            <German>JPC Flecktarn mit Koppel (Truppführer)</German>
+        </Key>
+        <Key ID="STR_cfv_jpc_weapons">
+            <English>JPC Flecktarn (Weapons)</English>
+            <German>JPC Flecktarn (Waffen)</German>
+        </Key>
+        <Key ID="STR_cfv_jpc_weapons_belt">
+            <English>JPC Flecktarn with Belt (Weapons)</English>
+            <German>JPC Flecktarn mit Koppel (Waffen)</German>
+        </Key>
+    </Package>
+</Project>
