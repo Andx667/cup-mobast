@@ -2,52 +2,52 @@
 <Project name="cmb">
     <Package name="ciras">
         <Key ID="STR_cmb_ciras_full_flecktarn">
-            <English>MOBAST (Flecktarn) Full</English>
-            <German>MOBAST (Flecktarn) Voll</German>
+            <English>MOBAST (Flecktarn) Variant 1</English>
+            <German>MOBAST (Flecktarn) Variante 1</German>
         </Key>
         <Key ID="STR_cmb_ciras_full_multitarn">
-            <English>MOBAST (Multitarn) Full</English>
-            <German>MOBAST (Multitarn) Voll</German>
+            <English>MOBAST (Multitarn) Variant 1</English>
+            <German>MOBAST (Multitarn) Variante 1</German>
         </Key>
         <Key ID="STR_cmb_ciras_full_tropentarn">
-            <English>MOBAST (Tropentarn) Full</English>
-            <German>MOBAST (Tropentarn) Voll</German>
+            <English>MOBAST (Tropentarn) Variant 1</English>
+            <German>MOBAST (Tropentarn) Variante 1</German>
         </Key>
         <Key ID="STR_cmb_ciras_light_flecktarn">
-            <English>MOBAST (Flecktarn) Light</English>
-            <German>MOBAST (Flecktarn) Leicht</German>
+            <English>MOBAST (Flecktarn) Variant 3</English>
+            <German>MOBAST (Flecktarn) Variante 3</German>
         </Key>
         <Key ID="STR_cmb_ciras_light_multitarn">
-            <English>MOBAST (Multitarn) Light</English>
-            <German>MOBAST (Multitarn) Leicht</German>
+            <English>MOBAST (Multitarn) Variant 3</English>
+            <German>MOBAST (Multitarn) Variante 3</German>
         </Key>
         <Key ID="STR_cmb_ciras_light_noptt_flecktarn">
-            <English>MOBAST (Flecktarn) Light, no PTT</English>
-            <German>MOBAST (Flecktarn) Leicht, ohne PTT</German>
+            <English>MOBAST (Flecktarn) Variant 4</English>
+            <German>MOBAST (Flecktarn) Variante 4</German>
         </Key>
         <Key ID="STR_cmb_ciras_light_noptt_multitarn">
-            <English>MOBAST (Multitarn) Light, no PTT</English>
-            <German>MOBAST (Multitarn) Leicht, ohne PTT</German>
+            <English>MOBAST (Multitarn) Variant 4</English>
+            <German>MOBAST (Multitarn) Variante 4</German>
         </Key>
         <Key ID="STR_cmb_ciras_light_noptt_tropentarn">
-            <English>MOBAST (Tropentarn) Light, no PTT</English>
-            <German>MOBAST (Tropentarn) Leicht, ohne PTT</German>
+            <English>MOBAST (Tropentarn) Variant 4</English>
+            <German>MOBAST (Tropentarn) Variante 4</German>
         </Key>
         <Key ID="STR_cmb_ciras_light_tropentarn">
-            <English>MOBAST (Tropentarn) Light</English>
-            <German>MOBAST (Tropentarn) Leicht</German>
+            <English>MOBAST (Tropentarn) Variant 3</English>
+            <German>MOBAST (Tropentarn) Variante 3</German>
         </Key>
         <Key ID="STR_cmb_ciras_patrol_flecktarn">
-            <English>MOBAST (Flecktarn) Patrol</English>
-            <German>MOBAST (Flecktarn) Patrouille</German>
+            <English>MOBAST (Flecktarn) Variant 2</English>
+            <German>MOBAST (Flecktarn) Variante 2</German>
         </Key>
         <Key ID="STR_cmb_ciras_patrol_multitarn">
-            <English>MOBAST (Multitarn) Patrol</English>
-            <German>MOBAST (Multitarn) Patrouille</German>
+            <English>MOBAST (Multitarn) Variant 2</English>
+            <German>MOBAST (Multitarn) Variante 2</German>
         </Key>
         <Key ID="STR_cmb_ciras_patrol_tropentarn">
-            <English>MOBAST (Tropentarn) Patrol</English>
-            <German>MOBAST (Tropentarn) Patrouille</German>
+            <English>MOBAST (Tropentarn) Variant 2</English>
+            <German>MOBAST (Tropentarn) Variante 2</German>
         </Key>
     </Package>
 </Project>

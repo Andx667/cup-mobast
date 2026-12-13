@@ -12,14 +12,13 @@ This is an unofficial add-on and not part of CUP. Please don't report problems w
 # Features
 
 - **CPC**: 12 fictional vests with a camouflage carrier
-- **MOBAST**: 4 vests on CUP's newer CIRAS, in the Bundeswehr's colours: carrier in plain Steingrau-Oliv (RAL 7013), pouches in camouflage, with a subdued German flag on the chest
-- **MOBAST Classic**: 5 vests on CUP's older CIRAS, in the same colours: team leader, patrol, grenadier, vehicle crew and empty
+- **MOBAST**: 9 vests on CUP's two CIRAS models, in the Bundeswehr's colours: carrier in plain Steingrau-Oliv (RAL 7013), pouches in camouflage, with a subdued German flag on the chest. Team leader, grenadier, vehicle crew and six variants with different pouches
 - **Backpacks**: CUP's small Scout Pack and its Kombat Pack, with and without radio, in all three camouflages
 - Every vest in Flecktarn, Tropentarn and Multitarn, matched to BWMod's uniforms
 - Same protection, weight and capacity as CUP's originals
 - English and German names, an inventory picture for every vest
 
-You find them in the arsenal as "CPC", "MOBAST" and "MOBAST Classic", followed by the camouflage.
+You find them in the arsenal as "CPC" and "MOBAST", followed by the camouflage.
 
 *Uniforms and helmets in the pictures are from [BWMod](https://steamcommunity.com/sharedfiles/filedetails/?id=1200127537) and not part of this mod.*
 

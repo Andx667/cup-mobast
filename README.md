@@ -11,8 +11,7 @@ __CUP MOBAST__ recreates the Bundeswehr's modular vest system MOBAST with CUP's 
 ## Features
 
 - **CPC**: 12 fictional vests with a camouflage carrier
-- **MOBAST**: 4 vests on CUP's newer CIRAS, in the Bundeswehr's colours: carrier in plain Steingrau-Oliv (RAL 7013), pouches in camouflage, with a subdued German flag on the chest
-- **MOBAST Classic**: 5 vests on CUP's older CIRAS, in the same colours: team leader, patrol, grenadier, vehicle crew and empty
+- **MOBAST**: 9 vests on CUP's two CIRAS models, in the Bundeswehr's colours: carrier in plain Steingrau-Oliv (RAL 7013), pouches in camouflage, with a subdued German flag on the chest. Team leader, grenadier, vehicle crew and six variants with different pouches
 - **Backpacks**: CUP's small Scout Pack and its Kombat Pack, with and without radio, in all three camouflages
 - Every vest in Flecktarn, Tropentarn and Multitarn, matched to BWMod's uniforms
 - Same protection, weight and capacity as CUP's originals
@@ -31,8 +30,8 @@ Classnames are `cmb_<carrier>_<role>_<camouflage>`, for example `cmb_cpc_tl_belt
 | Carrier | Roles |
 | --- | --- |
 | `cmb_cpc_` (CPC) | `tl`, `communications`, `medical`, `weapons`, `fast`, `light`, each also with `_belt` |
-| `cmb_ciras_` (MOBAST) | `full`, `patrol` (no front pouch), `light` (no front and back pouches), `light_noptt` (also no push-to-talk units) |
-| `cmb_cirasclassic_` (MOBAST Classic) | `tl`, `patrol`, `grenadier`, `crew`, `empty` |
+| `cmb_ciras_` (MOBAST) | `full` (Variant 1), `patrol` (Variant 2, no front pouch), `light` (Variant 3, no front and back pouches), `light_noptt` (Variant 4, also no push-to-talk units) |
+| `cmb_cirasclassic_` (MOBAST) | `tl`, `grenadier`, `crew`, `patrol` (Variant 5), `empty` (Variant 6) |
 
 Backpacks are `cmb_backpack_<type>_<camouflage>`, with the types `scout`, `kombat` and `kombat_radio`.
 

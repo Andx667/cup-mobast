@@ -2,64 +2,64 @@
 <Project name="cmb">
     <Package name="cirasclassic">
         <Key ID="STR_cmb_cirasclassic_crew_flecktarn">
-            <English>MOBAST Classic (Flecktarn) Vehicle Crew</English>
-            <German>MOBAST Classic (Flecktarn) Besatzung</German>
+            <English>MOBAST (Flecktarn) Vehicle Crew</English>
+            <German>MOBAST (Flecktarn) Fahrzeugbesatzung</German>
         </Key>
         <Key ID="STR_cmb_cirasclassic_crew_multitarn">
-            <English>MOBAST Classic (Multitarn) Vehicle Crew</English>
-            <German>MOBAST Classic (Multitarn) Besatzung</German>
+            <English>MOBAST (Multitarn) Vehicle Crew</English>
+            <German>MOBAST (Multitarn) Fahrzeugbesatzung</German>
         </Key>
         <Key ID="STR_cmb_cirasclassic_crew_tropentarn">
-            <English>MOBAST Classic (Tropentarn) Vehicle Crew</English>
-            <German>MOBAST Classic (Tropentarn) Besatzung</German>
+            <English>MOBAST (Tropentarn) Vehicle Crew</English>
+            <German>MOBAST (Tropentarn) Fahrzeugbesatzung</German>
         </Key>
         <Key ID="STR_cmb_cirasclassic_empty_flecktarn">
-            <English>MOBAST Classic (Flecktarn) Empty</English>
-            <German>MOBAST Classic (Flecktarn) Leer</German>
+            <English>MOBAST (Flecktarn) Variant 6</English>
+            <German>MOBAST (Flecktarn) Variante 6</German>
         </Key>
         <Key ID="STR_cmb_cirasclassic_empty_multitarn">
-            <English>MOBAST Classic (Multitarn) Empty</English>
-            <German>MOBAST Classic (Multitarn) Leer</German>
+            <English>MOBAST (Multitarn) Variant 6</English>
+            <German>MOBAST (Multitarn) Variante 6</German>
         </Key>
         <Key ID="STR_cmb_cirasclassic_empty_tropentarn">
-            <English>MOBAST Classic (Tropentarn) Empty</English>
-            <German>MOBAST Classic (Tropentarn) Leer</German>
+            <English>MOBAST (Tropentarn) Variant 6</English>
+            <German>MOBAST (Tropentarn) Variante 6</German>
         </Key>
         <Key ID="STR_cmb_cirasclassic_grenadier_flecktarn">
-            <English>MOBAST Classic (Flecktarn) Grenadier</English>
-            <German>MOBAST Classic (Flecktarn) Grenadier</German>
+            <English>MOBAST (Flecktarn) Grenadier</English>
+            <German>MOBAST (Flecktarn) Grenadier</German>
         </Key>
         <Key ID="STR_cmb_cirasclassic_grenadier_multitarn">
-            <English>MOBAST Classic (Multitarn) Grenadier</English>
-            <German>MOBAST Classic (Multitarn) Grenadier</German>
+            <English>MOBAST (Multitarn) Grenadier</English>
+            <German>MOBAST (Multitarn) Grenadier</German>
         </Key>
         <Key ID="STR_cmb_cirasclassic_grenadier_tropentarn">
-            <English>MOBAST Classic (Tropentarn) Grenadier</English>
-            <German>MOBAST Classic (Tropentarn) Grenadier</German>
+            <English>MOBAST (Tropentarn) Grenadier</English>
+            <German>MOBAST (Tropentarn) Grenadier</German>
         </Key>
         <Key ID="STR_cmb_cirasclassic_patrol_flecktarn">
-            <English>MOBAST Classic (Flecktarn) Patrol</English>
-            <German>MOBAST Classic (Flecktarn) Patrouille</German>
+            <English>MOBAST (Flecktarn) Variant 5</English>
+            <German>MOBAST (Flecktarn) Variante 5</German>
         </Key>
         <Key ID="STR_cmb_cirasclassic_patrol_multitarn">
-            <English>MOBAST Classic (Multitarn) Patrol</English>
-            <German>MOBAST Classic (Multitarn) Patrouille</German>
+            <English>MOBAST (Multitarn) Variant 5</English>
+            <German>MOBAST (Multitarn) Variante 5</German>
         </Key>
         <Key ID="STR_cmb_cirasclassic_patrol_tropentarn">
-            <English>MOBAST Classic (Tropentarn) Patrol</English>
-            <German>MOBAST Classic (Tropentarn) Patrouille</German>
+            <English>MOBAST (Tropentarn) Variant 5</English>
+            <German>MOBAST (Tropentarn) Variante 5</German>
         </Key>
         <Key ID="STR_cmb_cirasclassic_tl_flecktarn">
-            <English>MOBAST Classic (Flecktarn) TL</English>
-            <German>MOBAST Classic (Flecktarn) Truppführer</German>
+            <English>MOBAST (Flecktarn) Team Leader</English>
+            <German>MOBAST (Flecktarn) Truppführer</German>
         </Key>
         <Key ID="STR_cmb_cirasclassic_tl_multitarn">
-            <English>MOBAST Classic (Multitarn) TL</English>
-            <German>MOBAST Classic (Multitarn) Truppführer</German>
+            <English>MOBAST (Multitarn) Team Leader</English>
+            <German>MOBAST (Multitarn) Truppführer</German>
         </Key>
         <Key ID="STR_cmb_cirasclassic_tl_tropentarn">
-            <English>MOBAST Classic (Tropentarn) TL</English>
-            <German>MOBAST Classic (Tropentarn) Truppführer</German>
+            <English>MOBAST (Tropentarn) Team Leader</English>
+            <German>MOBAST (Tropentarn) Truppführer</German>
         </Key>
     </Package>
 </Project>
