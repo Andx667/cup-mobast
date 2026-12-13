@@ -4,9 +4,9 @@
 private _carrier = "ciras";
 private _camo = "Fleck";
 
-{ deleteVehicle _x } forEach (missionNamespace getVariable ["cfv_units", []]);
-cfv_units = [];
-private _prefix = format ["cfv_%1_", _carrier];
+{ deleteVehicle _x } forEach (missionNamespace getVariable ["cmb_units", []]);
+cmb_units = [];
+private _prefix = format ["cmb_%1_", _carrier];
 private _vests = "getNumber (_x >> 'scope') == 2" configClasses (configFile >> "CfgWeapons") apply { configName _x } select {
     _x find _prefix == 0 && { ("_tropentarn" in _x) == (_camo == "Tropen") } && { ("_multitarn" in _x) == (_camo == "Multi") }
 };
@@ -23,7 +23,7 @@ private _dir = getDir player;
         _unit setDir (_dir + _turn);
         if (isClass (configFile >> "CfgWeapons" >> _uniform)) then { _unit forceAddUniform _uniform };
         _unit addVest _vest;
-        cfv_units pushBack _unit;
+        cmb_units pushBack _unit;
     } forEach [[6, 180], [9, 0]];
 } forEach _vests;
-hint format ["%1: %2 of %3 vests applied", _carrier, { vest _x != "" } count cfv_units, count cfv_units];
+hint format ["%1: %2 of %3 vests applied", _carrier, { vest _x != "" } count cmb_units, count cmb_units];

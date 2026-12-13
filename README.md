@@ -1,24 +1,24 @@
-# CUP Flecktarn Vests
+# CUP MOBAST
 
 <p align="center">
-    <img src="./img/logo.png" alt="CUP Flecktarn Vests">
+    <img src="./img/logo.png" alt="CUP MOBAST">
 </p>
 
 __Requires__ [CUP Units](https://steamcommunity.com/sharedfiles/filedetails/?id=497661914), which itself needs [CUP Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=497660133) and [CBA_A3](https://steamcommunity.com/sharedfiles/filedetails/?id=450814997).
 
-__CUP Flecktarn Vests__ (CFV) adds CUP's CPC and CIRAS plate carriers in the Bundeswehr's Flecktarn, Tropentarn and Multitarn: 21 vests in three camouflages, for every role from rifleman to medic, and three backpacks to match. It is an unofficial add-on and not part of CUP.
+__CUP MOBAST__ recreates the Bundeswehr's modular vest system MOBAST with CUP's CIRAS plate carriers, and adds a fictional version of CUP's CPC. Everything comes in Flecktarn, Tropentarn and Multitarn: 21 vests per camouflage, for every role from rifleman to medic, and three backpacks to match. It is an unofficial add-on and not part of CUP.
 
 ## Features
 
-- **CPC**: 12 vests with a new camouflage carrier
-- **CIRAS**: 4 vests as the Bundeswehr wears it: carrier in plain Steingrau-Oliv (RAL 7013), pouches in camouflage, with a subdued German flag on the chest
-- **CIRAS Classic**: 5 vests on CUP's older CIRAS, in the same colours: team leader, patrol, grenadier, vehicle crew and empty
+- **CPC**: 12 fictional vests with a camouflage carrier
+- **MOBAST**: 4 vests on CUP's newer CIRAS, in the Bundeswehr's colours: carrier in plain Steingrau-Oliv (RAL 7013), pouches in camouflage, with a subdued German flag on the chest
+- **MOBAST Classic**: 5 vests on CUP's older CIRAS, in the same colours: team leader, patrol, grenadier, vehicle crew and empty
 - **Backpacks**: CUP's small Scout Pack and its Kombat Pack, with and without radio, in all three camouflages
 - Every vest in Flecktarn, Tropentarn and Multitarn, matched to BWMod's uniforms
 - Same protection, weight and capacity as CUP's originals
 - English and German names, an inventory picture for every vest
 
-![CPC and CIRAS in Flecktarn](./img/gallery_1_overview.jpg)
+![CPC and MOBAST in Flecktarn](./img/gallery_1_overview.jpg)
 ![Tropentarn](./img/gallery_5_tropentarn.jpg)
 ![Multitarn](./img/gallery_6_multitarn.jpg)
 
@@ -26,15 +26,15 @@ __CUP Flecktarn Vests__ (CFV) adds CUP's CPC and CIRAS plate carriers in the Bun
 
 ## Vests
 
-Classnames are `cfv_<carrier>_<role>_<camouflage>`, for example `cfv_cpc_tl_belt_flecktarn`. The camouflage is `flecktarn`, `tropentarn` or `multitarn`.
+Classnames are `cmb_<carrier>_<role>_<camouflage>`, for example `cmb_cpc_tl_belt_flecktarn`. The camouflage is `flecktarn`, `tropentarn` or `multitarn`.
 
 | Carrier | Roles |
 | --- | --- |
-| `cfv_cpc_` | `tl`, `communications`, `medical`, `weapons`, `fast`, `light`, each also with `_belt` |
-| `cfv_ciras_` | `full`, `patrol` (no front pouch), `light` (no front and back pouches), `light_noptt` (also no push-to-talk units) |
-| `cfv_cirasclassic_` | `tl`, `patrol`, `grenadier`, `crew`, `empty` |
+| `cmb_cpc_` (CPC) | `tl`, `communications`, `medical`, `weapons`, `fast`, `light`, each also with `_belt` |
+| `cmb_ciras_` (MOBAST) | `full`, `patrol` (no front pouch), `light` (no front and back pouches), `light_noptt` (also no push-to-talk units) |
+| `cmb_cirasclassic_` (MOBAST Classic) | `tl`, `patrol`, `grenadier`, `crew`, `empty` |
 
-Backpacks are `cfv_backpack_<type>_<camouflage>`, with the types `scout`, `kombat` and `kombat_radio`.
+Backpacks are `cmb_backpack_<type>_<camouflage>`, with the types `scout`, `kombat` and `kombat_radio`.
 
 ## Contributing
 

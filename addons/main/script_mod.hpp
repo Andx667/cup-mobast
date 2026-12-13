@@ -1,6 +1,6 @@
 #define MAINPREFIX z
-#define PREFIX cfv
-#define MOD_NAME CUP Flecktarn Vests
+#define PREFIX cmb
+#define MOD_NAME CUP MOBAST
 #define AUTHOR "Andx"
 
 #define REQUIRED_VERSION 2.18

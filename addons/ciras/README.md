@@ -1,4 +1,4 @@
-# cfv_ciras
+# cmb_ciras
 
 4 versions of CUP's newer CIRAS (`CUP_V_B_Ciras_*`, from the US Army part) in three camouflages, one file each (`Flecktarn.hpp`, `Tropentarn.hpp`, `Multitarn.hpp`). Tropentarn and Multitarn inherit from the Flecktarn vests.
 

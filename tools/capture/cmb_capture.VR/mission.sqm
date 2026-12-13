@@ -6,13 +6,13 @@ class Mission
     randomSeed=1990;
     class Intel
     {
-        briefingName="CFV gallery";
+        briefingName="CMB capture";
         startWeather=0;
         forecastWeather=0;
         year=2035;
         month=6;
         day=24;
-        hour=9;
+        hour=12;
         minute=0;
     };
     class Groups
@@ -26,7 +26,7 @@ class Mission
                 items=1;
                 class Item0
                 {
-                    position[]={3000,0,3000};
+                    position[]={4000,0,3900};
                     id=0;
                     side="WEST";
                     vehicle="B_Soldier_F";

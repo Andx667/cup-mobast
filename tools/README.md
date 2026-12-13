@@ -11,7 +11,7 @@ Python 3.12 with `numpy` and `pillow`, and Arma 3 Tools for `ImageToPAA` (set `A
 | `make_grids.py OUT_DIR` | Numbered test grids for reading a new model's UV layout in game |
 | `capture/capture.py OUT_DIR` | Starts Arma 3 with the dev build and photographs every vest, front and back |
 | `capture/build_icons.py OUT_DIR` | Turns those photos into two overview sheets. Always add `--sheets-only`, or it overwrites the inventory pictures with its own |
-| `capture/capture.py OUT_DIR tools/capture/cfv_gallery.Stratis` | The outdoor pictures for `img/gallery_*.jpg` (needs BWMod) |
+| `capture/capture.py OUT_DIR tools/capture/cmb_gallery.Stratis` | The outdoor pictures for `img/gallery_*.jpg` (needs BWMod) |
 | `hemtt photoshoot` | The inventory pictures (`data/ui`). It only makes missing ones, so delete the outdated ones first |
 | `show_vests.sqf` | For the debug console: all vests of one carrier on soldiers |
 | `config_style_checker.py`, `stringtable_validator.py` | The CI checks |

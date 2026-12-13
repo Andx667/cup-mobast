@@ -1,39 +1,39 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Project name="cfv">
+<Project name="cmb">
     <Package name="backpack">
-        <Key ID="STR_cfv_backpack_kombat_flecktarn">
+        <Key ID="STR_cmb_backpack_kombat_flecktarn">
             <English>Kombat Pack Flecktarn</English>
             <German>Kampfrucksack Flecktarn</German>
         </Key>
-        <Key ID="STR_cfv_backpack_kombat_multitarn">
+        <Key ID="STR_cmb_backpack_kombat_multitarn">
             <English>Kombat Pack Multitarn</English>
             <German>Kampfrucksack Multitarn</German>
         </Key>
-        <Key ID="STR_cfv_backpack_kombat_radio_flecktarn">
+        <Key ID="STR_cmb_backpack_kombat_radio_flecktarn">
             <English>Kombat Pack Flecktarn (Radio)</English>
             <German>Kampfrucksack Flecktarn (Funk)</German>
         </Key>
-        <Key ID="STR_cfv_backpack_kombat_radio_multitarn">
+        <Key ID="STR_cmb_backpack_kombat_radio_multitarn">
             <English>Kombat Pack Multitarn (Radio)</English>
             <German>Kampfrucksack Multitarn (Funk)</German>
         </Key>
-        <Key ID="STR_cfv_backpack_kombat_radio_tropentarn">
+        <Key ID="STR_cmb_backpack_kombat_radio_tropentarn">
             <English>Kombat Pack Tropentarn (Radio)</English>
             <German>Kampfrucksack Tropentarn (Funk)</German>
         </Key>
-        <Key ID="STR_cfv_backpack_kombat_tropentarn">
+        <Key ID="STR_cmb_backpack_kombat_tropentarn">
             <English>Kombat Pack Tropentarn</English>
             <German>Kampfrucksack Tropentarn</German>
         </Key>
-        <Key ID="STR_cfv_backpack_scout_flecktarn">
+        <Key ID="STR_cmb_backpack_scout_flecktarn">
             <English>Scout Pack Flecktarn</English>
             <German>Kleiner Rucksack Flecktarn</German>
         </Key>
-        <Key ID="STR_cfv_backpack_scout_multitarn">
+        <Key ID="STR_cmb_backpack_scout_multitarn">
             <English>Scout Pack Multitarn</English>
             <German>Kleiner Rucksack Multitarn</German>
         </Key>
-        <Key ID="STR_cfv_backpack_scout_tropentarn">
+        <Key ID="STR_cmb_backpack_scout_tropentarn">
             <English>Scout Pack Tropentarn</English>
             <German>Kleiner Rucksack Tropentarn</German>
         </Key>

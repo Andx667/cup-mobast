@@ -26,7 +26,7 @@ import xml.etree.ElementTree as ET
 
 
 ######## GLOBALS #########
-PROJECT_NAME = "cfv"
+PROJECT_NAME = "cmb"
 ##########################
 
 

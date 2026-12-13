@@ -1,5 +1,5 @@
 // Pictures for the README and the Workshop page: soldiers in BWMod's uniforms wearing the vests.
-// Run with: python tools/capture/capture.py OUT_DIR tools/capture/cfv_gallery.Stratis
+// Run with: python tools/capture/capture.py OUT_DIR tools/capture/cmb_gallery.Stratis
 waitUntil { time > 1 && !isNull findDisplay 46 };
 enableEnvironment false;
 showHUD false;
@@ -23,7 +23,7 @@ for "_i" from 0 to 4000 do {
         if (_trees > _best) then { _best = _trees; _spot = _pos };
     };
 };
-diag_log text format ["CFV_SPOT %1 dir %2 trees %3", _spot, _dir, _best];
+diag_log text format ["CMB_SPOT %1 dir %2 trees %3", _spot, _dir, _best];
 
 private _cam = "camera" camCreate _spot;
 _cam cameraEffect ["internal", "back"];
@@ -71,14 +71,14 @@ setApertureNew [110, 110, 110, 1];
     } forEach [["", 5.4, 1.45]];
     { deleteVehicle _x } forEach _units;
 } forEach [
-    ["overview", ["cfv_cpc_light_flecktarn", "cfv_ciras_full_flecktarn", "cfv_cpc_tl_flecktarn"]],
-    ["cpc", ["cfv_cpc_medical_belt_flecktarn", "cfv_cpc_tl_flecktarn", "cfv_cpc_light_flecktarn", "cfv_cpc_weapons_flecktarn", "cfv_cpc_communications_belt_flecktarn"]],
-    ["ciras", ["cfv_ciras_light_flecktarn", "cfv_ciras_full_flecktarn", "cfv_ciras_patrol_flecktarn", "cfv_ciras_light_noptt_flecktarn"]],
-    ["cirasclassic", ["cfv_cirasclassic_crew_flecktarn", "cfv_cirasclassic_tl_flecktarn", "cfv_cirasclassic_grenadier_flecktarn", "cfv_cirasclassic_patrol_flecktarn", "cfv_cirasclassic_empty_flecktarn"]],
-    ["tropentarn", ["cfv_ciras_light_tropentarn", "cfv_cpc_light_tropentarn", "cfv_ciras_full_tropentarn", "cfv_cpc_tl_tropentarn", "cfv_cirasclassic_tl_tropentarn"]],
-    ["multitarn", ["cfv_ciras_light_multitarn", "cfv_cpc_light_multitarn", "cfv_ciras_full_multitarn", "cfv_cpc_tl_multitarn", "cfv_cirasclassic_tl_multitarn"]]
+    ["overview", ["cmb_cpc_light_flecktarn", "cmb_ciras_full_flecktarn", "cmb_cpc_tl_flecktarn"]],
+    ["cpc", ["cmb_cpc_medical_belt_flecktarn", "cmb_cpc_tl_flecktarn", "cmb_cpc_light_flecktarn", "cmb_cpc_weapons_flecktarn", "cmb_cpc_communications_belt_flecktarn"]],
+    ["ciras", ["cmb_ciras_light_flecktarn", "cmb_ciras_full_flecktarn", "cmb_ciras_patrol_flecktarn", "cmb_ciras_light_noptt_flecktarn"]],
+    ["cirasclassic", ["cmb_cirasclassic_crew_flecktarn", "cmb_cirasclassic_tl_flecktarn", "cmb_cirasclassic_grenadier_flecktarn", "cmb_cirasclassic_patrol_flecktarn", "cmb_cirasclassic_empty_flecktarn"]],
+    ["tropentarn", ["cmb_ciras_light_tropentarn", "cmb_cpc_light_tropentarn", "cmb_ciras_full_tropentarn", "cmb_cpc_tl_tropentarn", "cmb_cirasclassic_tl_tropentarn"]],
+    ["multitarn", ["cmb_ciras_light_multitarn", "cmb_cpc_light_multitarn", "cmb_ciras_full_multitarn", "cmb_cpc_tl_multitarn", "cmb_cirasclassic_tl_multitarn"]]
 ];
 
-diag_log text "CFV_DONE";
+diag_log text "CMB_DONE";
 uiSleep 1;
 endMission "END1";

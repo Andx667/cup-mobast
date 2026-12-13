@@ -9,7 +9,7 @@ MODS = ["@CBA_A3", "@CUP Weapons", "@CUP Units", "@BWMod"]
 TIMEOUT = 1200
 
 out = Path(sys.argv[1]).resolve(); out.mkdir(parents=True, exist_ok=True)
-mission = Path(sys.argv[2] if len(sys.argv) > 2 else Path(__file__).parent / "cfv_capture.VR").resolve()
+mission = Path(sys.argv[2] if len(sys.argv) > 2 else Path(__file__).parent / "cmb_capture.VR").resolve()
 mods = [str(ARMA / "!Workshop" / m) for m in MODS] + [str(ROOT / ".hemttout" / "dev")]
 for m in mods:
     if not os.path.isdir(m): sys.exit(f"Mod folder not found: {m}")

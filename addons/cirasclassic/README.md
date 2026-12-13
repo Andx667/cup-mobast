@@ -1,4 +1,4 @@
-# cfv_cirasclassic
+# cmb_cirasclassic
 
 5 versions of CUP's older CIRAS (`CUP_V_PMC_CIRAS_OD_*`, from the PMC part) in three camouflages, one file each (`Flecktarn.hpp`, `Tropentarn.hpp`, `Multitarn.hpp`). Tropentarn and Multitarn inherit from the Flecktarn vests.
 
