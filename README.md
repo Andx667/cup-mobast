@@ -12,7 +12,7 @@ __CUP Flecktarn Vests__ (CFV) adds CUP's JPC, CPC and Osprey Mk4 plate carriers 
 
 - **JPC**: 11 vests with CUP's own Flecktarn, which CUP only ships on a light version
 - **CPC**: 12 vests with a new Flecktarn carrier
-- **Osprey Mk4**: 9 vests with new Flecktarn carrier and pouches, as a stand-in for the Bundeswehr's MOBAST
+- **Osprey Mk4**: 9 vests with new Flecktarn carrier and pouches, as a stand-in for the Bundeswehr's MOBAST, with a subdued German flag on the chest
 - Same protection, weight and capacity as CUP's originals
 - English and German names, an inventory picture for every vest
 
