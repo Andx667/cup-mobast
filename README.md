@@ -14,7 +14,7 @@ __CUP MOBAST__ recreates the Bundeswehr's modular vest system MOBAST with CUP's 
 - **MOBAST**: 9 vests on CUP's two CIRAS models, in the Bundeswehr's colours: carrier in plain Steingrau-Oliv (RAL 7013), pouches in camouflage, with a subdued German flag on the chest. Team leader, grenadier, vehicle crew and six variants with different pouches
 - **Backpacks**: CUP's small Scout Pack and its Kombat Pack, with and without radio, in all three camouflages
 - Every vest in Flecktarn, Tropentarn and Multitarn, matched to BWMod's uniforms
-- Every vest has armour level III; weight and capacity are the same as CUP's originals
+- Every vest has armour level III. All MOBAST vests weigh and carry the same; the CPC keeps CUP's weight and capacity
 - English and German names, an inventory picture for every vest
 
 ![CPC and MOBAST in Flecktarn](./img/gallery_1_overview.jpg)

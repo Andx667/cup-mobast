@@ -10,9 +10,10 @@
         armor = 16; \
         passThrough = 0.3; \
     }
-#define ARMOUR_LEVEL_III \
+#define MOBAST_ITEMINFO \
     descriptionShort = "$STR_A3_SP_AL_III"; \
     class ItemInfo: ItemInfo { \
+        MOBAST_LOAD; \
         class HitpointsProtectionInfo { \
             HIT_LEVEL_III(Chest); \
             HIT_LEVEL_III(Diaphragm); \

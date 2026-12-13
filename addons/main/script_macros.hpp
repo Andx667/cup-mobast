@@ -9,3 +9,8 @@
     dlc = QUOTE(PREFIX); \
     displayName = CSTRING(role); \
     picture = QPATHTOF(data\ui\DOUBLES(role,ca).paa)
+
+// Weight and capacity of every MOBAST vest, both CIRAS models. Goes into ItemInfo.
+#define MOBAST_LOAD \
+    mass = 80; \
+    containerClass = "Supply120"

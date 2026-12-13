@@ -8,7 +8,7 @@
     class GVAR(full_flecktarn): CUP_V_B_Ciras_Olive_USSF {
         VEST_COMMON(full_flecktarn);
         hiddenSelectionsTextures[] = {QPATHTOF(data\ciras_flecktarn_co.paa)};
-        ARMOUR_LEVEL_III;
+        MOBAST_ITEMINFO;
     };
 
     class CUP_V_B_Ciras_Olive2: CUP_V_B_CIRAS_Base {
@@ -17,7 +17,7 @@
     class GVAR(patrol_flecktarn): CUP_V_B_Ciras_Olive2 {
         VEST_COMMON(patrol_flecktarn);
         hiddenSelectionsTextures[] = {QPATHTOF(data\ciras_flecktarn_co.paa)};
-        ARMOUR_LEVEL_III;
+        MOBAST_ITEMINFO;
     };
 
     class CUP_V_B_Ciras_Olive3: CUP_V_B_CIRAS_Base {
@@ -26,7 +26,7 @@
     class GVAR(light_flecktarn): CUP_V_B_Ciras_Olive3 {
         VEST_COMMON(light_flecktarn);
         hiddenSelectionsTextures[] = {QPATHTOF(data\ciras_flecktarn_co.paa)};
-        ARMOUR_LEVEL_III;
+        MOBAST_ITEMINFO;
     };
 
     class CUP_V_B_Ciras_Olive4: CUP_V_B_CIRAS_Base {
@@ -35,5 +35,5 @@
     class GVAR(light_noptt_flecktarn): CUP_V_B_Ciras_Olive4 {
         VEST_COMMON(light_noptt_flecktarn);
         hiddenSelectionsTextures[] = {QPATHTOF(data\ciras_flecktarn_co.paa)};
-        ARMOUR_LEVEL_III;
+        MOBAST_ITEMINFO;
     };
