@@ -14,9 +14,9 @@ __CUP MOBAST__ recreates the Bundeswehr's modular vest system MOBAST with CUP's 
 
 ## Features
 
-- **MOBAST**: 9 vests on CUP's two CIRAS models, in the Bundeswehr's colours: carrier in plain Steingrau-Oliv (RAL 7013), pouches in camouflage, with a subdued German flag on the chest. Team leader, grenadier, vehicle crew and six variants with different pouches
+- **MOBAST**: 9 vests on CUP's two CIRAS models, in the Bundeswehr's colours: carrier in plain Steingrau-Oliv (RAL 7013), pouches in camouflage (on the newer CIRAS the cummerbund too), with a subdued German flag on the chest. Team leader, grenadier, vehicle crew and six variants with different pouches
 - **Backpacks**: CUP's small Scout Pack and its Kombat Pack, with and without radio, in all three camouflages
-- **With CFP**: Machine Gunner, Breacher and Rifleman on its LBT6094 carrier, and its Camelbak as Hydration Pack, in all three camouflages
+- **With CFP**: Machine Gunner, Breacher and Rifleman on its LBT6094 carrier with the cummerbund in camouflage, and its Camelbak as Hydration Pack, in all three camouflages
 - All camouflage is matched to BWMod's uniforms
 - Every vest has armour level III. The more pouches a vest has, the more it carries and weighs
 - English and German names, an inventory picture for every vest and backpack
