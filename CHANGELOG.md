@@ -9,6 +9,7 @@ All notable changes to this project are documented in this file. The format is b
 ### Changed
 
 * MOBAST - Change the cummerbund to camouflage on the 4 vests based on the newer CIRAS (#7) by Andx
+* MOBAST - Change the cummerbund to camouflage on the LBT6094 vests (#8) by Andx
 
 ## [1.0.0] - 2026-12-13
 

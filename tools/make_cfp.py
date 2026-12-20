@@ -1,5 +1,5 @@
 """Textures for the items based on the Community Factions Project (CFP): LBT6094 vests and the Camelbak as hydration pack.
-Same rules as make_ciras.py, whose painting functions this uses: plain carrier, camouflage on everything attached to it.
+Same rules as make_ciras.py, whose painting functions this uses: plain carrier, camouflage on the cummerbund and everything attached to it.
 Original pattern: no CFP pixels are used, only positions read off its layouts.
 Usage: python tools/make_cfp.py [camo ...], all of them by default"""
 import numpy as np
@@ -25,7 +25,9 @@ CARRIER = dict(
       +[strap((110, 1030), (145, 1040), (130, 1100), (95, 1090)), strap((375, 1030), (405, 1025), (430, 1085), (395, 1100)), strap((70, 1125), (97, 1140), (75, 1190), (45, 1175)), strap((425, 1130), (455, 1120), (482, 1175), (452, 1190))]
       +[row(992, y, 1390, y+44, 1050, 1108, 1163, 1220, 1276, 1335) for y in(626, 710, 799)]+[row(1042, y, 1430, y+40, 1095, 1147, 1205, 1258, 1315, 1372) for y in(954, 1037, 1125)],
   black=[box(238, 1168, 287, 1192), box(42, 110, 62, 210), box(42, 108, 98, 124), box(42, 196, 98, 212), box(474, 248, 494, 348), box(1450, 1075, 1520, 1168)],
-  flag=(216, 1057, 314, 1118))
+  flag=(216, 1057, 314, 1118),
+  cummerbund=[box(985, 560, 1400, 885), box(1028, 890, 1440, 1190),    # its two sides with MOLLE rows
+              box(1000, 250, 1382, 548), box(1000, 1225, 1348, 1512)])    # and their insides
 CHESTRIG = dict(black=[box(120, 0, 207, 70), box(400, 0, 480, 70), box(133, 90, 220, 175), box(410, 90, 500, 175), ((760, 45), (835, 70), (800, 165), (725, 135)), ((680, 115), (760, 170), (725, 225), (645, 180)),
      ((1250, 70), (1310, 35), (1330, 100), (1270, 140)), ((1310, 130), (1385, 90), (1430, 140), (1345, 200)), box(458, 770, 515, 835), box(537, 1155, 577, 1212), box(1000, 1258, 1027, 1510),
      box(1450, 85, 1520, 230), box(20, 190, 170, 295), box(228, 178, 462, 312), box(345, 490, 425, 610), box(600, 330, 720, 430)],
@@ -86,6 +88,7 @@ def cloth(name, camo, scale, light):
     return (grey + (printed - grey) * saturation) * brightness * light
 
 black, olive = np.array(BLACK, np.float32), np.array(OLIVE, np.float32)
+plain = np.ones((SIZE, SIZE, 3), np.float32)
 for name, camo in camos():
     for part, shapes, scale in (("chestrig", CHESTRIG, 0.85), ("belt", BELT, 1.6), ("boxmag", BOXMAG, 2.0), ("pouches", POUCHES, 2.0), ("buttpouch", BUTTPOUCH, 1.6), ("gear", GEAR, 0.85)):
         img = paint(cloth(name, camo, scale, CLOTH[name]), shapes, LBT)
@@ -93,8 +96,7 @@ for name, camo in camos():
         save(img.astype(np.float32), f"lbt6094/data/lbt6094_{part}_{name}_co")
     m = mask(RADIO)
     save((cloth(name, camo, 1.1, CLOTH[name]) * m + black * LBT * (1 - m)).astype(np.float32), f"lbt6094/data/lbt6094_radio_{name}_co")
-plain = np.ones((SIZE, SIZE, 3), np.float32)
-save(paint(plain * olive * LBT * 0.8, CARRIER, LBT * 0.8), "lbt6094/data/lbt6094_carrier_co")
+    save(paint(plain * olive * LBT * 0.8, CARRIER, LBT * 0.8, cloth(name, camo, 0.85, CLOTH[name])), f"lbt6094/data/lbt6094_carrier_{name}_co")
 save((plain * black * LBT * fuzz).astype(np.float32), "lbt6094/data/lbt6094_holster_co")
 
 for name, camo in camos():

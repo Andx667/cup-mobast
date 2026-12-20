@@ -9,7 +9,7 @@
             QPATHTOF(data\lbt6094_holster_co.paa),
             QPATHTOF(data\lbt6094_gear_multitarn_co.paa),
             QPATHTOF(data\lbt6094_radio_multitarn_co.paa),
-            QPATHTOF(data\lbt6094_carrier_co.paa)
+            QPATHTOF(data\lbt6094_carrier_multitarn_co.paa)
         };
     };
 
@@ -22,7 +22,7 @@
             QPATHTOF(data\lbt6094_holster_co.paa),
             QPATHTOF(data\lbt6094_gear_multitarn_co.paa),
             QPATHTOF(data\lbt6094_radio_multitarn_co.paa),
-            QPATHTOF(data\lbt6094_carrier_co.paa),
+            QPATHTOF(data\lbt6094_carrier_multitarn_co.paa),
             QPATHTOF(data\lbt6094_pouches_multitarn_co.paa),
             QPATHTOF(data\lbt6094_buttpouch_multitarn_co.paa)
         };
@@ -37,7 +37,7 @@
             QPATHTOF(data\lbt6094_holster_co.paa),
             QPATHTOF(data\lbt6094_gear_multitarn_co.paa),
             QPATHTOF(data\lbt6094_radio_multitarn_co.paa),
-            QPATHTOF(data\lbt6094_carrier_co.paa),
+            QPATHTOF(data\lbt6094_carrier_multitarn_co.paa),
             QPATHTOF(data\lbt6094_pouches_multitarn_co.paa),
             QPATHTOF(data\lbt6094_buttpouch_multitarn_co.paa)
         };
