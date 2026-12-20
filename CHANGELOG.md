@@ -4,6 +4,12 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-20
+
+### Changed
+
+* MOBAST - Change the cummerbund to camouflage on the 4 vests based on the newer CIRAS (#7) by Andx
+
 ## [1.0.0] - 2026-12-13
 
 ### Added
