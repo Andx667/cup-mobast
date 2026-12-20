@@ -1,6 +1,6 @@
 """Textures for CUP's two CIRAS models. The newer one ('camo1') has one sheet twice as wide as high: carrier left, pouches and gear right.
 The older one, "CIRAS Classic", has a sheet each for carrier ('camo1'), pouches ('camo2') and accessories ('camo3').
-As in the Bundeswehr, the carrier is plain Steingrau-Oliv (RAL 7013) and everything attached to it has the camouflage.
+As on the MOBAST, the carrier is plain Steingrau-Oliv (RAL 7013) and everything attached to it has the camouflage, on the newer model the cummerbund too.
 Original pattern: no CUP pixels are used, only positions read off CUP's own layout. The flag patch is drawn here as well.
 Usage: python tools/make_ciras.py [camo ...], all of them by default"""
 import numpy as np
@@ -49,7 +49,8 @@ CARRIER = dict(
         *(row(1608, y, 1832, y + 36, 1662, 1720, 1775) for y in (115, 183, 246, 297)),
         *(row(52, y, 274, y + 36, 115, 165, 222) for y in (1225, 1291, 1355, 1409)),
     ],
-    flag=(555, 1085, 687, 1169))    # chest, seen on the vests without the front pouch
+    flag=(555, 1085, 687, 1169),    # chest, seen on the vests without the front pouch
+    cummerbund=[((0, 1575), (330, 1510), (345, 1585), (940, 1585), (955, 1510), (1300, 1600), (1300, 1932), (0, 1932))])    # lower front with the wings
 GEAR = dict(
     black=[
         box(905, 3, 1288, 232), ((1290, 125), (1495, 125), (1495, 210), (1420, 368), (1375, 368), (1290, 190)),        # shears
@@ -126,8 +127,12 @@ def flag(img, corners, turned=False, light=1):
 
 fuzz = np.random.default_rng(7).normal(1, 0.09, (SIZE, SIZE, 1)).astype(np.float32)
 ribs = np.where((yy // 4 + (xx // 6) % 2) % 2, 1.08, 0.90).astype(np.float32)[..., None]
-def paint(cloth, part, light=1):
-    """One sheet or half: cloth everywhere, then gear, webbing and flag. light: factor for the fixed colours."""
+def paint(cloth, part, light=1, camo=None):
+    """One sheet or half: cloth everywhere, then gear, webbing and flag. light: factor for the fixed colours.
+    camo: the printed cloth for the part's cummerbund, if it has one."""
+    if camo is not None and "cummerbund" in part:
+        m = mask(part["cummerbund"], 2)
+        cloth = cloth * (1 - m) + camo * m
     img = cloth
     for key, colour, texture in (("black", BLACK, 1), ("hardware", OLIVE, 0.85), ("red", RED, 1), ("ochre", OCHRE, 1), ("webbing", OLIVE, ribs),
                                  ("zips", OLIVE, 0.55), ("velcro", OLIVE, 0.9 * fuzz)):
@@ -144,7 +149,7 @@ if __name__ == "__main__":    # make_cfp.py imports the functions above
         saturation, brightness = COLOUR[name]
         printed = wobble(pattern(camo, SCALE)); grey = printed.mean(2, keepdims=True)
         printed = (grey + (printed - grey) * saturation) * brightness
-        save(np.concatenate((paint(olive, CARRIER), paint(printed, GEAR)), 1), f"ciras/data/ciras_{name}_co")
+        save(np.concatenate((paint(olive, CARRIER, camo=printed), paint(printed, GEAR)), 1), f"ciras/data/ciras_{name}_co")
         save(paint(printed * CLASSIC, CLASSIC_POUCHES, CLASSIC), f"cirasclassic/data/cirasclassic_pouches_{name}_co")
         save(paint(printed * CLASSIC, CLASSIC_GEAR, CLASSIC), f"cirasclassic/data/cirasclassic_accessories_{name}_co")
     save(paint(olive * CLASSIC, CLASSIC_CARRIER, CLASSIC), "cirasclassic/data/cirasclassic_carrier_co")
