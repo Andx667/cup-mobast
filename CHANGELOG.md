@@ -4,6 +4,10 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+### Added
+
+* Helmet - Add the Gefechtshelm on CUP's ACH, with and without headset, in green, Flecktarn, Tropentarn and Multitarn (#10) by Andx
+
 ## [1.1.0] - 2026-12-20
 
 ### Changed

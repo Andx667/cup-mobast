@@ -52,7 +52,7 @@ setApertureNew [138, 138, 138, 1];
             default { "Fleck" };
         };
         _unit forceAddUniform ("BWA3_Uniform_" + _camo);
-        _unit addHeadgear ("BWA3_OpsCore_FastMT_" + _camo);
+        _unit addHeadgear format ["cmb_ach_%1_%2tarn", ["plain", "headset"] select (_forEachIndex % 2), ["fleck", "tropen", "multi"] select (["Fleck", "Tropen", "Multi"] find _camo)]; // both versions in turn
         private _isPack = isClass (configFile >> "CfgVehicles" >> _x); // backpacks: worn with a vest, seen from behind
         _unit addVest ([_x, "cmb_ciras_light_flecktarn"] select _isPack);
         if (_isPack) then { _unit addBackpack _x };
