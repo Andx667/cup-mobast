@@ -7,6 +7,7 @@ Python 3.12 with `numpy` and `pillow`, and Arma 3 Tools for `ImageToPAA` (set `A
 | `make_ciras.py [CAMO ...]` | CIRAS and CIRAS Classic: carrier, pouches, gear and German flag |
 | `make_backpack.py [CAMO ...]` | Scout Pack and Kombat Pack textures |
 | `make_cfp.py [CAMO ...]` | The items based on Community Factions Project: LBT6094 vests and Hydration Pack |
+| `make_helmet.py [green] [CAMO ...]` | The Gefechtshelm on CUP's ACH |
 | `flecktarn.py` | The three patterns with their colours, and the painting functions all of them use |
 | `make_grids.py OUT_DIR` | Numbered test grids for reading a new model's UV layout in game |
 | `capture/capture.py OUT_DIR` | Starts Arma 3 with the dev build and photographs every vest, front and back |
